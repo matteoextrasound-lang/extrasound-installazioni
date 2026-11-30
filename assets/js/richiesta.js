@@ -65,8 +65,8 @@
       .then(function(j){
         L.clear(); form.reset(); altro.hidden = true; altro.querySelector('textarea').disabled = true;
         msg.hidden = false; msg.className = 'req-msg ok';
-        msg.innerHTML = '<strong>Richiesta inviata' + (j.numero ? ' (n. ' + j.numero + ')' : '') + '.</strong> Ti abbiamo mandato una copia a ' +
-          d.email.replace(/[<>&]/g, '') + '. Ti rispondiamo con il preventivo.';
+        msg.innerHTML = '<strong>Richiesta inviata' + (j.numero ? ' (n. ' + j.numero + ')' : '') + '.</strong> Ti rispondiamo con il preventivo all\u2019indirizzo ' +
+          d.email.replace(/[<>&"']/g, '') + '.';
         msg.scrollIntoView({block:'nearest', behavior:'smooth'});
         btn.textContent = 'Inviata';
       })

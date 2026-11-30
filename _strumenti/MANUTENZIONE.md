@@ -89,7 +89,7 @@ Questa cartella non viene pubblicata (GitHub Pages ignora le cartelle che inizia
 - "Richiedi preventivo" porta a `richiesta.html` (modulo in `assets/js/richiesta.js`), che invia a
   `https://www.extrasound.it/wp-json/extrasound-b2b/v1/richiesta`.
 - L'endpoint è lo snippet Code Snippets n. 45 "B2B - Ricezione liste prodotti" (copia in `_strumenti/wp-snippet-richieste-b2b.php`):
-  salva la richiesta in Bacheca > Richieste B2B, manda email a info@extrasound.it e una copia al cliente.
+  salva la richiesta in Bacheca > Richieste B2B e manda email solo a info@extrasound.it. Nessuna copia al cliente: il modulo non deve mai poter spedire email a un indirizzo scritto da chi lo compila (si potrebbe usare per mandare spam a nome di extrasound.it). Il Rispondi a contiene solo l'email validata del referente.
 - Se l'endpoint non risponde, la pagina propone un'email precompilata a info@extrasound.it.
 
 ## Pulsante "Extrasound B2B" su extrasound.it (dal 24/11/2026)

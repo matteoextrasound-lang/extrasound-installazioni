@@ -6,7 +6,9 @@
  * Da incollare in Code Snippets (ambito: "Esegui ovunque").
  * - Endpoint: POST /wp-json/extrasound-b2b/v1/richiesta
  * - Ogni richiesta viene salvata in Bacheca > Richieste B2B (non pubblica)
- * - Email a info@extrasound.it (Rispondi a = referente) e copia al referente.
+ * - Email SOLO a info@extrasound.it (Rispondi a = email del referente).
+ *   Nessuna email parte mai verso l'indirizzo scritto nel modulo: altrimenti chiunque
+ *   potrebbe usare il modulo per far arrivare email da extrasound.it a indirizzi di altri.
  */
 
 const ES_B2B_DEST    = 'info@extrasound.it';
@@ -131,14 +133,11 @@ function es_b2b_richiesta( WP_REST_Request $req ) {
 		update_post_meta( $id, '_es_b2b_prodotti', $righe );
 	}
 
-	$h      = array( 'Content-Type: text/html; charset=UTF-8', 'Reply-To: ' . $d['referente'] . ' <' . $d['email'] . '>' );
+	// Rispondi a: solo l'indirizzo, già validato con is_email(); il nome non entra nell'intestazione
+	$h      = array( 'Content-Type: text/html; charset=UTF-8', 'Reply-To: ' . $d['email'] );
 	$ogg    = 'Richiesta preventivo B2B ' . $numero . ' · ' . $d['ragione_sociale'];
 	$inviata = wp_mail( ES_B2B_DEST, $ogg, $html, $h );
-	wp_mail( $d['email'], 'Extrasound B2B: abbiamo ricevuto la tua lista ' . $numero,
-		'<p>Grazie, abbiamo ricevuto la richiesta. Ti rispondiamo con il preventivo.</p>' . $html
-		. '<p>Extrasound · Via Archimede 605, 47521 Cesena (FC) · 0547645626 · ' . ES_B2B_DEST . '</p>',
-		array( 'Content-Type: text/html; charset=UTF-8', 'Reply-To: Extrasound <' . ES_B2B_DEST . '>' ) );
-
+	// Nessuna copia al cliente: vedi nota in alto.
 	if ( ! $numero && ! $inviata ) {
 		return es_b2b_errore( 'Invio non riuscito.', 500 );
 	}
