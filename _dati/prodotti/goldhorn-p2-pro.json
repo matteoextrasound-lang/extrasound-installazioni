@@ -1,0 +1,172 @@
+{
+ "id": 39920,
+ "slug": "goldhorn-p2-pro",
+ "model": "P2 PRO",
+ "cat": "R",
+ "tipo_label": "Lettore Hi-Res car audio",
+ "meta": "Goldhorn P2 PRO: lettore DSD256 per auto con doppio DAC AKM AK4493, 6 uscite RCA e uscite digitali. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore DSD256 · 2 DAC AKM AK4493",
+  "4 ingressi alto livello · 2 AUX",
+  "6 RCA · ottica · coassiale"
+ ],
+ "righe": [
+  "Lettore Hi-Res",
+  "Sorgente per un processore",
+  "194 × 145,6 × 40,5 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P2 PRO</strong> è un lettore Hi-Res per l'auto con decodifica DSD256 in hardware e due DAC AKM AK4493.",
+  "Passa il segnale a un processore dall'uscita ottica o coassiale fino a 192 kHz / 24 bit, oppure dalle 6 uscite RCA."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Decodifica DSD256 in hardware.",
+    "2 DAC AKM AK4493 (32 bit / 768 kHz PCM).",
+    "Operazionale Texas Instruments OPA2604.",
+    "Misure dal disegno Goldhorn: 194 × 145,6 × 40,5 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "4 ingressi alto livello.",
+    "2 ingressi AUX."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "6 uscite RCA.",
+    "1 uscita ottica.",
+    "1 uscita coassiale fino a 192 kHz / 24 bit."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Ingressi digitali ottico e coassiale.",
+    "8 × 80 W + 4 × 150 W / 4 Ω max."
+   ]
+  },
+  {
+   "titolo": "Goldhorn DSPA 816 PRO",
+   "link": "scheda-goldhorn-dspa-816-pro.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-816-PRO.jpg",
+   "alt": "Goldhorn DSPA 816 PRO nero visto dai due lati",
+   "voci": [
+    "Ingressi ottico e coassiale fino a 192 kHz / 24 bit.",
+    "8 × 80 W / 4 Ω max."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Sorgente per un impianto multivia",
+   "apparecchio": "Processore DSP",
+   "voci": [
+    "Uscita ottica o coassiale verso il processore, che divide le vie e pilota gli amplificatori.",
+    "Schema Goldhorn nelle immagini qui sotto."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sugli ingressi alto livello, oppure sorgente sugli ingressi AUX."
+    ],
+    [
+     "Uscite",
+     "Ottica o coassiale verso il processore; in alternativa le 6 uscite RCA."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p2-pro-dsd-player-transport-hi-fi-con-uscite-digitali-e-controllo-da-app",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P2 PRO",
+   "url": "https://www.goldhornaudio.com/product/dsd-player-only/p2pro.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO.jpg",
+  "alt": "Goldhorn P2 PRO nero, lato uscite RCA e lato porte USB"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO.jpg",
+  "alt": "Goldhorn P2 PRO nero visto dai due lati",
+  "caption": "Controllo dal pannello, dal telecomando o dall'app Goldhorn."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO.jpg",
+  "alt": "Goldhorn P2 PRO, pannelli con uscite RCA e porte",
+  "titolo": "Connessioni",
+  "caption": "Ingressi alto livello e AUX, 6 uscite RCA, uscite ottica e coassiale, porte USB."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P2 PRO",
+   "caption": "Disegno quotato"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO-schema.jpg",
+   "alt": "Schema del Goldhorn P2 PRO con processore esterno e impianto multivia",
+   "caption": "Schema Goldhorn: processore esterno e impianto multivia"
+  }
+ ]
+}

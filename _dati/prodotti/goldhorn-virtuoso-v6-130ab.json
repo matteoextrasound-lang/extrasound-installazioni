@@ -1,0 +1,168 @@
+{
+ "id": 49735,
+ "slug": "goldhorn-virtuoso-v6-130ab",
+ "model": "Virtuoso V6.130AB",
+ "cat": "V",
+ "tipo_label": "Amplificatore car audio",
+ "meta": "Goldhorn Virtuoso V6.130AB: amplificatore classe AB 6 × 130 W / 4 Ω a 14,4 V, alimentazione 11–16 V. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "6 canali · classe AB",
+  "6 × 130 W / 4 Ω · 14,4 V",
+  "11–16 V · S/N > 105 dB(A)"
+ ],
+ "righe": [
+  "Amplificatore",
+  "Dopo un processore DSP",
+  "400 × 217 × 57 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn Virtuoso V6.130AB</strong> è un amplificatore in classe AB a 6 canali: 6 × 130 W / 4 Ω a 14,4 V con THD+N ≤ 1%.",
+  "6 ingressi RCA, ciascuno con il suo potenziometro di guadagno: si collega alle uscite RCA di un processore DSP."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "6 × 130 W / 4 Ω a 14,4 V, THD+N ≤ 1%.",
+    "Risposta 20 Hz – 100 kHz.",
+    "S/N > 105 dB (A); THD+N ≤ 0,01%.",
+    "Alimentazione 11–16 V DC.",
+    "Misure dal disegno Goldhorn: 400 × 217 × 57 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "6 ingressi RCA con regolazione del guadagno per canale.",
+    "Livello del segnale 1,4 – 7 Vp-p."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "6 uscite altoparlanti.",
+    "Morsetti di alimentazione sul lato connettori."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Goldhorn DSP16 Ultra",
+   "link": "scheda-goldhorn-dsp16-ultra.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-uscite-rca.jpg",
+   "alt": "Goldhorn DSP16 Ultra nero dal lato delle 16 uscite RCA",
+   "voci": [
+    "16 ingressi alto livello e 16 uscite RCA.",
+    "Taratura da software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Goldhorn DSP 10",
+   "link": "scheda-goldhorn-dsp-10.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/GoldHornAudio-DSP-10.jpg",
+   "alt": "Due Goldhorn DSP 10 neri, lato uscite RCA e lato connettori",
+   "voci": [
+    "8 ingressi alto livello e 10 uscite RCA.",
+    "Bluetooth 5.0 aptX HD."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Dopo un processore DSP",
+   "apparecchio": "Virtuoso V6.130AB",
+   "voci": [
+    "Ingressi RCA dalle uscite del processore, una coppia di canali per via.",
+    "Guadagno di ogni canale regolato sul livello del processore."
+   ],
+   "zone": [
+    {
+     "label": "Canali 1–2 · anteriori"
+    },
+    {
+     "label": "Canali 3–4 · posteriori"
+    },
+    {
+     "label": "Canali 5–6 · subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "Dal comando remoto (REM) del processore: l'amplificatore si accende e si spegne con l'impianto."
+    ],
+    [
+     "Ingressi",
+     "Uscite RCA del processore sugli ingressi RCA; guadagni al minimo prima della taratura."
+    ],
+    [
+     "Uscite",
+     "Uscite altoparlanti verso le vie: polarità rispettata."
+    ],
+    [
+     "Guadagno",
+     "Alzare il guadagno di ogni canale fino al livello del processore, senza distorsione."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi ed equalizzazione si regolano nel processore a monte; sull'amplificatore solo il guadagno."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-virtuoso-v6-130ab-amplificatore-classe-ab-6-canali",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn Virtuoso V6.130AB",
+   "url": "https://www.goldhornaudio.com/product/virtuoso-amplifier/virtuosoamplifier-v6.130ab.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+  "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-guadagno-ingressi.jpg",
+  "alt": "Gli ingressi RCA del Goldhorn Virtuoso V6.130AB con i potenziometri di guadagno",
+  "caption": "Un potenziometro di guadagno per ogni ingresso, da MIN a MAX."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+  "alt": "Goldhorn Virtuoso V6.130AB dal lato dei connettori: alimentazione, uscite altoparlanti e ingressi RCA",
+  "titolo": "Connessioni",
+  "caption": "Alimentazione, uscite altoparlanti e ingressi RCA dorati."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-misure.jpg",
+   "alt": "Disegno quotato del Goldhorn Virtuoso V6.130AB",
+   "caption": "Disegno quotato: 400 × 217 × 57 mm"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-componenti.jpg",
+   "alt": "Componenti interni del Goldhorn Virtuoso V6.130AB",
+   "caption": "Interno: condensatori ELNA e WIMA, operazionali TI OPA1612, doppio toroidale"
+  }
+ ]
+}

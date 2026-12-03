@@ -82,6 +82,8 @@
       Object.keys(state).forEach(function(k){ pick(k, '*'); });
       h.split('&').forEach(function(kv){ var p = kv.split('='); if (p.length === 2 && p[0] in state) pick(p[0], p[1]); });
       apply();
+      /* nelle pagine con spiegazioni sopra l'elenco si scende fino ai filtri */
+      if (box.getBoundingClientRect().top > window.innerHeight * 0.8) box.scrollIntoView({behavior:'smooth', block:'start'});
     }
     fromHash(); window.addEventListener('hashchange', fromHash);
   });

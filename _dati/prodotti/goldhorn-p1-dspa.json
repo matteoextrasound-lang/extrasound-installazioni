@@ -1,0 +1,175 @@
+{
+ "id": 39292,
+ "slug": "goldhorn-p1-dspa",
+ "model": "P1 DSPA",
+ "cat": "U",
+ "tipo_label": "Lettore con DSP amplificato",
+ "meta": "Goldhorn P1 DSPA: lettore Hi-Res con DSP a 10 canali e amplificatore a 4 canali integrato, 6 uscite RCA. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore con DSP amplificato",
+  "DSP 10 canali · 4 canali amplificati",
+  "6 RCA · Bluetooth 5.0"
+ ],
+ "righe": [
+  "Lettore con DSP amplificato",
+  "Quattro altoparlanti più subwoofer attivo",
+  "180 × 140,5 × 36 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P1 DSPA</strong> riunisce lettore Hi-Res, DSP a 10 canali e amplificatore a 4 canali: pilota direttamente quattro altoparlanti e, dalle uscite RCA, un subwoofer attivo o altri amplificatori.",
+  "DAC TI PCM1690 con decodifica DSD256; Bluetooth 5.0; collegamento plug & play."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "DSP a 10 canali.",
+    "Amplificatore integrato a 4 canali (potenza non dichiarata da Goldhorn, da confermare).",
+    "DAC TI PCM1690 (24 bit / 192 kHz); DSD256 in hardware.",
+    "Bluetooth 5.0.",
+    "Misure dal disegno Goldhorn: 180 × 140,5 × 36 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "Ingressi alto livello dalla radio originale (numero da confermare).",
+    "Bluetooth 5.0."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "4 uscite alto livello amplificate.",
+    "6 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Quattro altoparlanti e subwoofer attivo",
+   "apparecchio": "P1 DSPA",
+   "voci": [
+    "Le 4 uscite amplificate pilotano anteriori e posteriori.",
+    "Un'uscita RCA porta il segnale al subwoofer attivo (schema Goldhorn)."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · canali amplificati"
+    },
+    {
+     "label": "Posteriori · canali amplificati"
+    },
+    {
+     "label": "Subwoofer attivo · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sugli ingressi alto livello."
+    ],
+    [
+     "Uscite",
+     "4 uscite amplificate agli altoparlanti; RCA verso subwoofer attivo o amplificatori."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p1-dspa-processore-audio-hi-end-con-dac-integrato",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P1 DSPA",
+   "url": "https://www.goldhornaudio.com/product/dsd-with-dsp-amplifier/p1dspa.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSPA.jpg",
+  "alt": "Goldhorn P1 DSPA color oro rosa, lato connettori e lato USB"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-p1-dspa-fronte.jpg",
+  "alt": "Goldhorn P1 DSPA, lato con porte USB e connettori",
+  "caption": "Controllo da app Goldhorn e Bluetooth."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSPA.jpg",
+  "alt": "Goldhorn P1 DSPA, lato con i connettori e le uscite RCA",
+  "titolo": "Connessioni",
+  "caption": "Connettori di alimentazione e alto livello, 6 uscite RCA, porte USB."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-p1-dspa-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P1 DSPA",
+   "caption": "Disegno quotato: 180 × 140,5 × 36 mm"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-p1-dspa-schema-1-1.jpg",
+   "alt": "Schema del Goldhorn P1 DSPA con quattro altoparlanti e subwoofer attivo via RCA",
+   "caption": "Schema Goldhorn: quattro altoparlanti e subwoofer attivo"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-p1-dspa-schema-2-1.jpg",
+   "alt": "Schema del Goldhorn P1 DSPA con due vie anteriore, posteriori e subwoofer",
+   "caption": "Schema Goldhorn: due vie anteriore, posteriori e subwoofer"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": 40129,
+ "slug": "goldhorn-p3-dspa-plus",
+ "model": "P3 DSPA PLUS",
+ "cat": "U",
+ "tipo_label": "Lettore con DSP amplificato",
+ "meta": "Goldhorn P3 DSPA PLUS: lettore con DSP a 20 canali e amplificatore 8 × 80 W + 2 × 150 W / 4 Ω max, 12 ingressi alto livello. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore con DSP · 20 canali",
+  "8 × 80 W + 2 × 150 W / 4 Ω max",
+  "12 alto livello · 12 RCA"
+ ],
+ "righe": [
+  "Lettore con DSP amplificato",
+  "Impianti multicanale di fascia alta",
+  "296 × 217 × 43 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P3 DSPA PLUS</strong> riunisce lettore, DSP a 20 canali e amplificatore in classe D a 10 canali: 8 × 80 W e 2 × 150 W / 4 Ω massimi.",
+  "12 ingressi alto livello per sistemi originali multicanale; EQ a 31 bande sulle uscite e regolazione a 5 bande e ritardo sugli ingressi."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "20 canali in uscita.",
+    "Amplificatore classe D a 10 canali: 8 × 80 W + 2 × 150 W / 4 Ω massimi.",
+    "EQ a 31 bande sulle uscite; EQ a 5 bande e ritardo sugli ingressi.",
+    "Funzione OTG per lo smartphone.",
+    "Misure dal disegno Goldhorn: 296 × 217 × 43 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "12 ingressi alto livello.",
+    "2 ingressi RCA."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "10 uscite alto livello amplificate.",
+    "12 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V6.130AB",
+   "link": "scheda-goldhorn-virtuoso-v6-130ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "6 × 130 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto su radio originale",
+   "apparecchio": "P3 DSPA PLUS",
+   "voci": [
+    "Ingressi alto livello dai cavi degli altoparlanti originali.",
+    "8 canali da 80 W per le vie anteriori e posteriori; i 2 canali da 150 W per il subwoofer."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi dell'impianto originale sui 12 ingressi alto livello."
+    ],
+    [
+     "Uscite",
+     "10 uscite amplificate agli altoparlanti; 12 RCA verso amplificatori aggiuntivi."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p3-dspa-plus-processore-dsp-amplificato-hi-res-per-car-audio-top-di-gamma",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P3 DSPA PLUS",
+   "url": "https://www.goldhornaudio.com/product/dsd-with-dsp-amplifier/p3dspaplus.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS.jpg",
+  "alt": "Goldhorn P3 DSPA PLUS rosso con alette di raffreddamento"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS-interno.jpg",
+  "alt": "Interno del Goldhorn P3 DSPA PLUS",
+  "caption": "Interno: trasformatore toroidale, condensatori e scheda DSP."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS.jpg",
+  "alt": "Goldhorn P3 DSPA PLUS visto dai due lati",
+  "titolo": "Connessioni",
+  "caption": "Ingressi alto livello e RCA, uscite amplificate, 12 uscite RCA, porte USB."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P3 DSPA PLUS",
+   "caption": "Disegno quotato: 296 × 217 × 43 mm"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS-car.jpg",
+   "alt": "Auto vista dall'alto con altoparlanti e subwoofer di un impianto Goldhorn",
+   "caption": "Disposizione degli altoparlanti in auto (Goldhorn)"
+  }
+ ]
+}

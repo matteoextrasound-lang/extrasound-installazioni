@@ -1,0 +1,180 @@
+{
+ "id": 38971,
+ "slug": "goldhorn-p2-dsp-pro-v2",
+ "model": "P2 DSP PRO V2.0",
+ "cat": "Q",
+ "tipo_label": "Lettore Hi-Res con DSP",
+ "meta": "Goldhorn P2 DSP PRO V2.0: lettore Hi-Res con DSP a 31 bande, 6 DAC ESS, 8 ingressi alto livello e 12 uscite RCA. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore con DSP · 6 DAC ESS ES9038Q2M",
+  "8 ingressi alto livello · 2 AUX · ottico",
+  "12 uscite RCA · EQ 31 bande"
+ ],
+ "righe": [
+  "Lettore con DSP",
+  "Processore per impianti multivia",
+  "241 × 180 × 50 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P2 DSP PRO V2.0</strong> è lettore Hi-Res e processore DSP: 8 ingressi alto livello per la radio originale e 12 uscite RCA verso gli amplificatori.",
+  "DSP con equalizzatore a 31 bande e rotazione di fase da 0° a 360° a passi di 1°; ingresso ottico fino a 192 kHz / 24 bit."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "6 DAC ESS ES9038Q2M (32 bit / 768 kHz PCM).",
+    "DSP con equalizzatore a 31 bande.",
+    "Fase regolabile da 0° a 360° (passo 1°).",
+    "Chip Goldhorn GHA1000.",
+    "Misure dal disegno Goldhorn: 241 × 180 × 50 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "8 ingressi alto livello.",
+    "2 ingressi AUX.",
+    "1 ingresso ottico fino a 192 kHz / 24 bit."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "12 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V6.130AB",
+   "link": "scheda-goldhorn-virtuoso-v6-130ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "6 × 130 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto multivia con amplificatori esterni",
+   "apparecchio": "P2 DSP PRO",
+   "voci": [
+    "Il segnale della radio originale entra dagli ingressi alto livello, il processore divide le vie.",
+    "12 uscite RCA: fino a 6 coppie di canali verso gli amplificatori."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sugli 8 ingressi alto livello; sorgente digitale sull'ottico."
+    ],
+    [
+     "Uscite",
+     "12 uscite RCA verso gli amplificatori, una coppia per via."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p2-dsp-pro-v2-player-dsp-hi-res-a-12-canali-con-6-dac-ess-e-taratura-31-bande",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P2 DSP PRO V2.0",
+   "url": "https://www.goldhornaudio.com/product/dsd-with-dsp/p2dsppro.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO.jpg",
+  "alt": "Goldhorn P2 DSP PRO color oro rosa, lato uscite RCA e lato porte USB"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO.jpg",
+  "alt": "Goldhorn P2 DSP PRO visto dai due lati",
+  "caption": "Controllo da pannello, telecomando e app Goldhorn."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO.jpg",
+  "alt": "Goldhorn P2 DSP PRO, pannelli con uscite RCA e porte",
+  "titolo": "Connessioni",
+  "caption": "Ingressi alto livello e AUX, ottico, 12 uscite RCA, porte USB."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P2 DSP PRO",
+   "caption": "Disegno quotato: 241 × 180 × 50 mm"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO-schema.jpg",
+   "alt": "Schema del Goldhorn P2 DSP PRO V2.0 con autoradio originale e impianto multivia con amplificatori",
+   "caption": "Schema Goldhorn: autoradio originale e impianto multivia"
+  }
+ ]
+}

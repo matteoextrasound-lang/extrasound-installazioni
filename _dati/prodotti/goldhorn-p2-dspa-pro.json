@@ -1,0 +1,178 @@
+{
+ "id": 39762,
+ "slug": "goldhorn-p2-dspa-pro",
+ "model": "P2 DSPA PRO",
+ "cat": "U",
+ "tipo_label": "Lettore con DSP amplificato",
+ "meta": "Goldhorn P2 DSPA PRO: lettore con DSP a 31 bande e amplificatore 8 × 80 W / 4 Ω max, 8 ingressi alto livello, 8 RCA. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore con DSP · EQ 31 bande",
+  "8 × 80 W / 4 Ω max · classe D",
+  "8 alto livello · 8 RCA · Bluetooth 5.0"
+ ],
+ "righe": [
+  "Lettore con DSP amplificato",
+  "Impianto a tre vie completo",
+  "16 canali in uscita"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P2 DSPA PRO</strong> riunisce lettore, DSP con equalizzatore a 31 bande e amplificatore in classe D da 8 × 80 W / 4 Ω massimi.",
+  "8 ingressi alto livello per la radio originale, 8 uscite amplificate per gli altoparlanti e 8 uscite RCA per subwoofer o amplificatori."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "DSP con equalizzatore a 31 bande.",
+    "Amplificatore classe D, 8 × 80 W / 4 Ω massimi.",
+    "DAC TI PCM1690 (24 bit / 192 kHz).",
+    "Bluetooth 5.0."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "8 ingressi alto livello.",
+    "Bluetooth 5.0."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "8 uscite alto livello amplificate.",
+    "8 uscite RCA.",
+    "16 canali in totale."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto su radio originale",
+   "apparecchio": "P2 DSPA PRO",
+   "voci": [
+    "Ingressi alto livello dai cavi degli altoparlanti originali.",
+    "8 canali amplificati per anteriori e posteriori a più vie; RCA verso l'amplificatore del subwoofer."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sugli 8 ingressi alto livello."
+    ],
+    [
+     "Uscite",
+     "8 uscite amplificate agli altoparlanti; RCA verso il subwoofer o altri amplificatori."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p2-dspa-pro-all-in-one-car-dsp-con-amplificatore-8x80w-bluetooth-5-0-e-16-canali-di-uscita",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P2 DSPA PRO",
+   "url": "https://www.goldhornaudio.com/product/dsd-with-dsp-amplifier/p2dspapro.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO.jpg",
+  "alt": "Goldhorn P2 DSPA PRO rosso visto di tre quarti"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO-inside.jpg",
+  "alt": "Interno del Goldhorn P2 DSPA PRO",
+  "caption": "Interno: scheda elettronica, trasformatore toroidale e connettori RCA."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO.jpg",
+  "alt": "Goldhorn P2 DSPA PRO, lato uscite e lato porte",
+  "titolo": "Connessioni",
+  "caption": "Ingressi alto livello, uscite amplificate, 8 uscite RCA, porte USB."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P2 DSPA PRO",
+   "caption": "Disegno quotato"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO-esempio.jpg",
+   "alt": "Schema del Goldhorn P2 DSPA PRO con tre vie anteriore e posteriore e subwoofer",
+   "caption": "Schema Goldhorn: tre vie anteriore e posteriore con subwoofer"
+  }
+ ]
+}

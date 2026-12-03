@@ -1,0 +1,165 @@
+{
+ "id": 39376,
+ "slug": "goldhorn-dspa-206",
+ "model": "DSPA 206",
+ "cat": "D",
+ "tipo_label": "DSP amplificato",
+ "meta": "Goldhorn DSPA 206: DSP amplificato 4 × 50 W / 4 Ω max in classe AB, 4 ingressi alto livello, 6 uscite RCA. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "DSP amplificato · classe AB",
+  "4 × 50 W / 4 Ω max",
+  "4 alto livello · 2 RCA · 6 RCA out"
+ ],
+ "righe": [
+  "DSP amplificato",
+  "Quattro altoparlanti più subwoofer",
+  "Formato compatto"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn DSPA 206</strong> è un DSP con amplificatore in classe AB da 4 × 50 W / 4 Ω massimi: si collega alla radio originale e pilota direttamente quattro altoparlanti.",
+  "Le 6 uscite RCA portano il segnale a un subwoofer attivo o ad altri amplificatori; Bluetooth 5.0 aptX."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Amplificatore classe AB, 4 × 50 W / 4 Ω massimi.",
+    "Bluetooth 5.0: aptX, AAC, SBC.",
+    "Taratura da software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "4 ingressi alto livello.",
+    "2 ingressi RCA.",
+    "Bluetooth 5.0."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "4 uscite alto livello amplificate.",
+    "6 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto su radio originale",
+   "apparecchio": "DSPA 206",
+   "voci": [
+    "Ingressi alto livello dai cavi degli altoparlanti originali.",
+    "4 canali amplificati per anteriori e posteriori; RCA verso subwoofer attivo o amplificatore."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sui 4 ingressi alto livello, oppure sorgente sui 2 RCA."
+    ],
+    [
+     "Uscite",
+     "4 uscite amplificate agli altoparlanti; RCA verso il subwoofer."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-dspa-206-processore-dsp-amplificatore-2-in-6-out-per-ottimizzazione-hi-fi",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn DSPA 206",
+   "url": "https://www.goldhornaudio.com/product/dsp-amplifier/dspa206.html"
+  },
+  {
+   "label": "software DSPA 206 (Goldhorn)",
+   "url": "https://www.goldhornaudio.com/zb_users/upload/2024/11/202411201732170605881303.pdf"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSP206.jpg",
+  "alt": "Goldhorn DSPA 206 nero visto dai due lati"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSP206.jpg",
+  "alt": "Goldhorn DSPA 206 nero",
+  "caption": "Taratura da software Goldhorn su PC."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSP-206-2-sides.jpg",
+  "alt": "Goldhorn DSPA 206: pannello con connettori, uscite RCA, remote e USB",
+  "titolo": "Connessioni",
+  "caption": "Connettore di alimentazione e alto livello, uscite RCA, presa remote e USB."
+ }
+}

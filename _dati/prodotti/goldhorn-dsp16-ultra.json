@@ -1,0 +1,173 @@
+{
+ "id": 49695,
+ "slug": "goldhorn-dsp16-ultra",
+ "model": "DSP16 Ultra",
+ "cat": "X",
+ "tipo_label": "Processore DSP",
+ "meta": "Goldhorn DSP16 Ultra: processore DSP con DSP ADI a 3 core, 2 DAC ES9038Pro, 16 ingressi alto livello e 16 uscite RCA. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Processore DSP · ADI 3 core",
+  "16 ingressi alto livello",
+  "16 uscite RCA · 2 DAC ES9038Pro"
+ ],
+ "righe": [
+  "Processore DSP",
+  "Impianti multivia con amplificatori esterni",
+  "16 uscite RCA"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn DSP16 Ultra</strong> è un processore DSP senza amplificazione: 16 ingressi alto livello e 16 uscite RCA verso gli amplificatori.",
+  "DSP ADI a 3 core a 295 MHz, 2 DAC ES9038Pro, clock a femtosecondi, ritardo a passi di 0,005 ms; risposta in uscita 10 Hz – 80 kHz."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "DSP ADI a 3 core, 295 MHz.",
+    "2 DAC ES9038Pro (32 bit / 768 kHz PCM); clock a femtosecondi.",
+    "Ritardo a passi di 0,005 ms.",
+    "Risposta in uscita 10 Hz – 80 kHz.",
+    "Collegamento smartphone con OTG."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "16 ingressi alto livello."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "16 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V6.130AB",
+   "link": "scheda-goldhorn-virtuoso-v6-130ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "6 × 130 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto multivia con amplificatori esterni",
+   "apparecchio": "DSP16 Ultra",
+   "voci": [
+    "Il segnale della radio originale entra dagli ingressi alto livello, il processore divide le vie.",
+    "16 uscite RCA: fino a 8 coppie di canali verso gli amplificatori."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi dell'impianto originale sui 16 ingressi alto livello."
+    ],
+    [
+     "Uscite",
+     "16 uscite RCA verso gli amplificatori, una coppia per via."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-dsp16-ultra-processore-dsp-16-canali-con-doppio-dac-es9038pro",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn DSP16 Ultra",
+   "url": "https://www.goldhornaudio.com/product/stand-alone/dsp16ultra.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-uscite-rca.jpg",
+  "alt": "Goldhorn DSP16 Ultra nero dal lato delle 16 uscite RCA"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-luce-rossa.jpg",
+  "alt": "Goldhorn DSP16 Ultra su un piano scuro",
+  "caption": "Taratura da software Goldhorn."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-pannello-ingressi.jpg",
+  "alt": "Goldhorn DSP16 Ultra dal lato degli ingressi: porte USB, connettori alto livello e alimentazione",
+  "titolo": "Connessioni",
+  "caption": "Lato ingressi: porte USB, connettori alto livello, ingressi digitali e alimentazione."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-uscite-rca.jpg",
+   "alt": "Goldhorn DSP16 Ultra, lato delle 16 uscite RCA",
+   "caption": "Lato uscite RCA"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": 49738,
+ "slug": "goldhorn-ae280",
+ "model": "AE280",
+ "cat": "D",
+ "tipo_label": "DSP amplificato Ethernet",
+ "meta": "Goldhorn AE280: DSP amplificato con interfaccia Ethernet 100BASE-T1 per BMW Serie G Harman Kardon, 12 × 80 W + 4 × 150 W / 4 Ω max. Schemi per l'installatore.",
+ "chiave": [
+  "DSP amplificato · Ethernet 100BASE-T1",
+  "12 × 80 W + 4 × 150 W / 4 Ω max",
+  "BMW Serie G Harman Kardon"
+ ],
+ "righe": [
+  "DSP amplificato Ethernet",
+  "BMW Serie G con Harman Kardon",
+  "331 × 217 × 43 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn AE280</strong> è un DSP amplificato per le BMW Serie G con impianto Harman Kardon: riceve l'audio dalla rete Ethernet 100BASE-T1 dell'auto, con installazione plug & play specifica per il veicolo.",
+  "24 canali DSP: 12 uscite da 80 W e 4 da 150 W / 4 Ω massimi, 2 uscite BLT da 200 W / 4 Ω massimi, 16 uscite RCA."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "24 canali DSP.",
+    "12 × 80 W + 4 × 150 W / 4 Ω massimi; 2 uscite BLT da 200 W / 4 Ω massimi.",
+    "Installazione plug & play specifica per il veicolo.",
+    "Misure dal disegno Goldhorn: 331 × 217 × 43 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "Interfaccia Ethernet 100BASE-T1 dell'auto.",
+    "Ingressi digitali e Bluetooth: vedi immagine Goldhorn (da confermare)."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "16 uscite alto livello amplificate.",
+    "16 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "BMW Serie G Harman Kardon",
+   "icona": "rete",
+   "voci": [
+    "Collegamento alla rete Ethernet 100BASE-T1 dell'auto.",
+    "Prima dell'ordine: verificare modello e impianto dell'auto con Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "BMW Serie G con impianto Harman Kardon",
+   "apparecchio": "AE280",
+   "voci": [
+    "Il segnale arriva in digitale dalla rete Ethernet dell'auto, senza ingressi alto livello.",
+    "Le uscite amplificate pilotano gli altoparlanti; le uscite BLT i woofer o i subwoofer."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midrange"
+    },
+    {
+     "label": "Posteriori e centrale"
+    },
+    {
+     "label": "Woofer e subwoofer · uscite BLT",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Collegamento plug & play sulla rete Ethernet 100BASE-T1 dell'auto."
+    ],
+    [
+     "Uscite",
+     "16 uscite amplificate agli altoparlanti; 16 RCA per amplificatori aggiuntivi."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-ae280-dsp-amplificato-ethernet-bmw-harman-kardon",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn AE280",
+   "url": "https://www.goldhornaudio.com/product/ethernet-dsp-amplifier/ae280.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-ae280-fronte-retro.jpg",
+  "alt": "Due Goldhorn AE280 neri visti dai due lati"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-ae280-caratteristiche.jpg",
+  "alt": "Riepilogo grafico delle funzioni del Goldhorn AE280",
+  "caption": "Riepilogo Goldhorn: Ethernet 100BASE-T1, doppio DSP ADI, 16 uscite amplificate, 16 RCA, uscite BTL."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-ae280-vista-tre-quarti.jpg",
+  "alt": "Goldhorn AE280 di tre quarti con le uscite RCA e i connettori laterali",
+  "titolo": "Connessioni",
+  "caption": "16 uscite RCA e connettori laterali."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/goldhorn-ae280-misure.jpg",
+   "alt": "Disegno quotato del Goldhorn AE280",
+   "caption": "Disegno quotato: 331 × 217 × 43 mm"
+  }
+ ]
+}

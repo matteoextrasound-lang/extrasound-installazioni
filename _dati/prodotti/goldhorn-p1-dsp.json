@@ -1,0 +1,167 @@
+{
+ "id": 45144,
+ "slug": "goldhorn-p1-dsp",
+ "model": "P1 DSP",
+ "cat": "Q",
+ "tipo_label": "Lettore Hi-Res con DSP",
+ "meta": "Goldhorn P1 DSP: lettore Hi-Res con DSP per auto, 4 ingressi alto livello, 8 uscite RCA e Bluetooth 5.0. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore Hi-Res con DSP",
+  "4 ingressi alto livello · USB-OTG",
+  "8 uscite RCA · Bluetooth 5.0"
+ ],
+ "righe": [
+  "Lettore con DSP",
+  "Processore per 4 amplificatori stereo",
+  "8 uscite RCA"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P1 DSP</strong> unisce lettore Hi-Res e processore DSP: prende il segnale della radio originale dagli ingressi alto livello e lo divide sulle 8 uscite RCA verso gli amplificatori.",
+  "Bluetooth 5.0 aptX HD, ingresso USB-OTG per lo smartphone; surround SKYATOM e loudness dinamica."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Processore DSP con taratura da software Goldhorn.",
+    "Surround SKYATOM e loudness dinamica.",
+    "Bluetooth 5.0: aptX HD, aptX, AAC, SBC.",
+    "Controllo da pannello, telecomando e comandi al volante (immagine Goldhorn)."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "4 ingressi alto livello.",
+    "1 ingresso USB-OTG.",
+    "1 ingresso ottico (dalla descrizione Goldhorn)."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "8 uscite RCA."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V6.130AB",
+   "link": "scheda-goldhorn-virtuoso-v6-130ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "6 × 130 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto multivia con amplificatori esterni",
+   "apparecchio": "P1 DSP",
+   "voci": [
+    "Il segnale della radio originale entra dagli ingressi alto livello, il processore divide le vie.",
+    "Uscite RCA verso gli amplificatori: una coppia di canali per ogni via."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sui 4 ingressi alto livello; smartphone su USB-OTG o Bluetooth."
+    ],
+    [
+     "Uscite",
+     "8 uscite RCA verso gli amplificatori: una coppia per via."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p1-dsp-player-hi-res-dsd-con-dsp-8-canali",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P1 DSP",
+   "url": "https://www.goldhornaudio.com/product/dsd-with-dsp/p1dsp.html"
+  },
+  {
+   "label": "download Goldhorn (software e manuali)",
+   "url": "https://www.goldhornaudio.com/download.html"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSP.jpg",
+  "alt": "Goldhorn P1 DSP nero, lato uscite RCA e lato porte USB"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSP-controller.jpg",
+  "alt": "Telecomando, comandi al volante e pannello con display per il Goldhorn P1 DSP",
+  "caption": "Comandi previsti da Goldhorn: telecomando, comandi al volante, pannello con display."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSP.jpg",
+  "alt": "Goldhorn P1 DSP, pannelli con uscite RCA e porte",
+  "titolo": "Connessioni",
+  "caption": "Ingressi alto livello, USB, uscite RCA."
+ }
+}

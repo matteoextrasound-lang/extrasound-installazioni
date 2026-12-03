@@ -18,11 +18,13 @@ from jinja2 import Environment, FileSystemLoader
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATI = ROOT / "_dati" / "prodotti"
-V = "23"  # versione di css/js
+V = "25"  # versione di css/js
 
 SOTTO = {  # sottocategorie: codice -> etichetta
     "M": "Amplificatori multicanale", "P": "Da incasso a parete", "S": "Da incasso a soffitto",
     "L": "LCR per home cinema", "2": "Stereo 2+2 vie", "W": "Subwoofer da incasso", "A": "Amplificati", "E": "Da esterno", "H": "Home cinema, AV e finali", "N": "Streamer di rete",
+    "R": "Lettori Hi-Res", "Q": "Lettori con DSP", "U": "Lettori con DSP amplificato", "D": "DSP amplificati",
+    "X": "Processori DSP", "V": "Amplificatori",
 }
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -50,7 +52,7 @@ VECCHIE = {'href="amplificatori.html"': 'href="elettroniche.html#cat=M"', 'href=
 
 
 def linea(p):
-    return "" if p["tipo"] == "sorgente" else LINEA.get(p["slug"], "Z")
+    return "" if p["tipo"] in ("sorgente", "caraudio") else LINEA.get(p["slug"], "Z")
 
 
 def etichette(p):
@@ -250,6 +252,7 @@ def main():
         p["fonti"] = fonti_ufficiali.fonti(p)
         amp = p["tipo"] == "amplificatore"
         p["lista"], p["lista_label"] = (("sorgenti.html", "Sorgenti") if p["tipo"] == "sorgente" else
+                                        ("caraudio.html", "Car audio") if p["tipo"] == "caraudio" else
                                         ("elettroniche.html", "Elettroniche") if amp else ("diffusori.html", "Diffusori"))
         ln = linea(p)
         p["crumb2"] = [(etichette(p)[k], f'{p["lista"]}#linea={k}') for k in ln]
@@ -270,14 +273,15 @@ def main():
     # elenchi
     for nome, sel_f, filtri in (("elettroniche.html", lambda p: p["tipo"] == "amplificatore", ["M", "H"]),
                                 ("diffusori.html", lambda p: p["tipo"] == "diffusore", ["P", "S", "L", "2", "W", "A", "E"]),
-                                ("sorgenti.html", lambda p: p["tipo"] == "sorgente", [])):
+                                ("sorgenti.html", lambda p: p["tipo"] == "sorgente", []),
+                                ("caraudio.html", lambda p: p["tipo"] == "caraudio", ["R", "Q", "U", "D", "X", "V"])):
         f = ROOT / nome
         if not f.exists():
             continue
         s = f.read_text(encoding="utf-8")
         sel = [p for p in prodotti if sel_f(p)]
         sel.sort(key=lambda p: (p["brand"], p["model"]))
-        s = re.sub(r"<!-- LISTA -->.*?<!-- /LISTA -->", lambda _: "<!-- LISTA -->\n" + lista(sel, filtri, nome != "sorgenti.html") + "\n<!-- /LISTA -->", s, flags=re.S)
+        s = re.sub(r"<!-- LISTA -->.*?<!-- /LISTA -->", lambda _: "<!-- LISTA -->\n" + lista(sel, filtri, nome not in ("sorgenti.html", "caraudio.html")) + "\n<!-- /LISTA -->", s, flags=re.S)
         f.write_text(s, encoding="utf-8")
     # catalogo letto dal modulo preventivi di extrasound.it (snippet 45): solo questi prodotti sono accettati
     cat = {p["slug"]: f'{p["brand"]} {p["model"]}' for p in sorted(prodotti, key=lambda x: x["slug"])}

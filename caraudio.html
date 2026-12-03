@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car audio · Extrasound B2B</title>
+<meta name="description" content="Elettroniche car audio Goldhorn: lettori Hi-Res, processori DSP, DSP amplificati e amplificatori. Come funziona un impianto, collegamenti e schemi per l'installatore.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=25">
+</head>
+<body>
+<!-- HEADER -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="grunge" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.4 0.09" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.95" result="mask"/>
+    <feComposite in="SourceGraphic" in2="mask" operator="in"/>
+  </filter>
+</svg>
+<canvas class="bg-waves" aria-hidden="true"></canvas>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Extrasound B2B, home"><img src="https://www.extrasound.it/wp-content/uploads/logo-rosso-bianco-extrasound.png" alt="Extrasound" width="500" height="76"><span class="logo-b2b">B2B</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><span></span><span></span></button>
+  <nav id="menu" class="main-menu" aria-label="Menu principale">
+    <div class="has-sub is-current">
+      <button class="sub-toggle" aria-expanded="false" aria-controls="sub-prodotti">Prodotti<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <div class="submenu" id="sub-prodotti">
+        <a href="elettroniche.html">Elettroniche</a>
+        <a class="sub-2" href="elettroniche.html#linea=Z">Uscita a impedenza</a>
+        <a class="sub-2" href="elettroniche.html#linea=V">Uscita a tensione costante 70/100 V</a>
+        <a href="diffusori.html">Diffusori</a>
+        <a class="sub-2" href="diffusori.html#linea=Z">A impedenza</a>
+        <a class="sub-2" href="diffusori.html#linea=V">A tensione costante 70/100 V</a>
+        <a href="sorgenti.html">Sorgenti</a>
+        <a href="caraudio.html" aria-current="page">Car audio</a>
+      </div>
+    </div>
+    <a href="impianti.html" class="menu-link">Impianti tipo</a>
+    <a href="https://www.extrasound.it/" class="menu-link menu-shop" title="Torna al sito B2C extrasound.it"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>B2C</a>
+    <a href="contatti.html" class="menu-cta">Contattaci</a>
+  </nav>
+</header>
+<!-- /HEADER -->
+
+<main>
+  <section class="page-hero page-hero-sm">
+    <div class="wrap">
+      <p class="kicker"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Prodotti</p>
+      <h1>Car audio</h1>
+      <p class="lead">Elettroniche Goldhorn per l'auto: lettori Hi-Res, processori DSP, DSP amplificati e amplificatori. Quasi tutte si collegano alla <strong>radio originale</strong> dagli ingressi alto livello, senza sostituirla. Qui sotto come funziona un impianto, i tipi di collegamento e quale apparecchio serve; in ogni scheda ingressi, uscite, potenze e schemi.</p>
+    </div>
+  </section>
+
+  <section class="band ca-band">
+    <div class="wrap">
+      <h2 class="ca-h2">Come funziona un impianto</h2>
+      <p class="ca-p">Il segnale parte dalla radio originale, entra nel DSP, che lo divide per via (tweeter, midwoofer, subwoofer) e lo corregge; poi l'amplificatore, interno o esterno, dà potenza agli altoparlanti. Tutto è alimentato dalla batteria a 12 V.</p>
+      <div class="ca-scroll">
+      <svg class="ca-diag" viewBox="0 -24 960 460" role="img" aria-label="Schema di un impianto car audio: batteria con fusibile, radio originale, DSP amplificato, altoparlanti anteriori e posteriori, amplificatore esterno e subwoofer, PC per la taratura">
+        <defs><marker id="ca-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+        <!-- batteria -->
+        <g transform="translate(20 24)"><rect class="box" width="150" height="70" rx="6"/><rect class="pole" x="28" y="-8" width="18" height="10"/><rect class="pole neg" x="104" y="-8" width="18" height="10"/>
+          <text class="t" x="75" y="34">Batteria 12 V</text><text class="s" x="75" y="54">+ e − dell'auto</text></g>
+        <!-- fusibile -->
+        <path class="pw" d="M57 16V6H230"/><g transform="translate(230 -4)"><rect class="fuse" width="44" height="20" rx="4"/><path class="fz" d="M8 10h28"/></g>
+        <text class="s l" x="230" y="34">fusibile vicino alla batteria</text>
+        <path class="pw" d="M274 6H420V150" marker-end="url(#ca-ar)"/>
+        <text class="lbl red" x="428" y="96">B+</text>
+        <!-- massa -->
+        <path class="gnd" d="M450 150V112H500"/><path class="gnd" d="M500 104v16M507 108v8M514 111v2"/><text class="s l" x="520" y="116">GND al telaio, punto pulito e vicino</text>
+        <!-- radio -->
+        <g transform="translate(20 190)"><rect class="box" width="190" height="96" rx="6"/><rect class="scr" x="14" y="14" width="96" height="40" rx="3"/><circle class="kn" cx="150" cy="34" r="14"/>
+          <text class="t" x="95" y="78">Radio originale</text></g>
+        <path class="hl" d="M210 214H380M210 226H380M210 238H380M210 250H380"/>
+        <text class="s l" x="222" y="204">cavi altoparlanti</text>
+        <text class="lbl" x="222" y="272">ingressi alto livello</text>
+        <path class="acc" d="M118 286V316H340V288H380" marker-end="url(#ca-ar)"/><text class="s l" x="134" y="310">ACC · accensione</text>
+        <!-- DSP -->
+        <g transform="translate(380 150)"><rect class="dev" width="220" height="150" rx="8"/><rect class="led" x="16" y="16" width="34" height="7" rx="2"/>
+          <text class="tw" x="110" y="66">DSP amplificato</text><text class="sw" x="110" y="88">divide le vie · ritardi</text><text class="sw" x="110" y="106">equalizzazione · fase</text>
+          <text class="sw" x="110" y="134">uscite amplificate · RCA · REM</text></g>
+        <!-- PC -->
+        <path class="usb" d="M490 300V350"/><g transform="translate(420 350)"><rect class="box" width="140" height="58" rx="5"/><text class="t" x="70" y="26">PC Windows</text><text class="s" x="70" y="44">software Goldhorn</text></g>
+        <text class="s l" x="498" y="330">USB · taratura</text>
+        <!-- altoparlanti -->
+        <path class="sp" d="M600 178H700"/><path class="sp" d="M600 196H700"/><path class="sp" d="M600 228H700"/><path class="sp" d="M600 246H700"/>
+        <g transform="translate(724 156)"><circle class="spk" cx="10" cy="22" r="10"/><circle class="spk" cx="48" cy="22" r="18"/><circle class="spk-in" cx="48" cy="22" r="7"/>
+          <text class="t l" x="80" y="18">Anteriori</text><text class="s l" x="80" y="36">tweeter + midwoofer</text></g>
+        <g transform="translate(724 220)"><circle class="spk" cx="48" cy="22" r="16"/><circle class="spk-in" cx="48" cy="22" r="6"/>
+          <text class="t l" x="80" y="18">Posteriori</text><text class="s l" x="80" y="36">o vie aggiuntive</text></g>
+        <!-- amplificatore esterno e sub -->
+        <path class="rca" d="M600 282H650V370H700"/><path class="rem" d="M600 292H640V380H700"/>
+        <text class="s l" x="612" y="410">RCA + REM</text>
+        <g transform="translate(700 344)"><rect class="dev" width="136" height="56" rx="6"/><text class="tw" x="68" y="26">Amplificatore</text><text class="sw" x="68" y="44">ingressi RCA</text></g>
+        <path class="sp" d="M836 372H862"/>
+        <g transform="translate(864 340)"><rect class="spk" width="64" height="64" rx="6"/><circle class="spk-in" cx="32" cy="32" r="20"/></g>
+        <text class="t" x="896" y="424">Subwoofer</text>
+      </svg>
+      </div>
+      <ul class="ca-legend">
+        <li><i class="k-pw"></i>Alimentazione B+ con fusibile</li>
+        <li><i class="k-hl"></i>Alto livello dalla radio</li>
+        <li><i class="k-acc"></i>Accensione ACC / REM</li>
+        <li><i class="k-rca"></i>Segnale RCA (basso livello)</li>
+        <li><i class="k-sp"></i>Cavi degli altoparlanti</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band ca-band ca-alt">
+    <div class="wrap">
+      <h2 class="ca-h2">I quattro tipi di apparecchio</h2>
+      <div class="ca-grid">
+        <div class="ca-card"><h3>Lettore Hi-Res</h3><p>Sorgente: legge file musicali ad alta risoluzione e Bluetooth. Non divide le vie e non amplifica: passa il segnale, di solito in digitale (ottico o coassiale), a un processore.</p><p class="ca-ex"><a href="#cat=R" data-cat-link="R">Goldhorn P1, P2 PRO, P3 PLUS</a></p></div>
+        <div class="ca-card"><h3>Processore DSP</h3><p>Prende il segnale della radio, lo divide per via e lo corregge. Ha solo uscite RCA: <strong>serve un amplificatore</strong> per ogni coppia di canali. Alcuni hanno anche il lettore integrato.</p><p class="ca-ex"><a href="#cat=X" data-cat-link="X">DSP 10, DSP16 Ultra</a> · con lettore: <a href="#cat=Q" data-cat-link="Q">P1 DSP, P2 DSP PRO, P5 DSP Ultra</a></p></div>
+        <div class="ca-card"><h3>DSP amplificato</h3><p>Processore e amplificatore in un solo apparecchio: dalla radio originale agli altoparlanti senza altri componenti. Le uscite RCA servono per un subwoofer attivo o amplificatori in più.</p><p class="ca-ex"><a href="#cat=D" data-cat-link="D">DSPA 206 … 2416 Ultra, AE280</a> · con lettore: <a href="#cat=U" data-cat-link="U">P1/P2/P3 DSPA</a></p></div>
+        <div class="ca-card"><h3>Amplificatore</h3><p>Dà potenza agli altoparlanti. Ingressi RCA dal processore, un potenziometro di guadagno per canale. Si accende col filo REM del processore.</p><p class="ca-ex"><a href="#cat=V" data-cat-link="V">Virtuoso V4.145AB, V6.130AB</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band ca-band">
+    <div class="wrap">
+      <h2 class="ca-h2">I collegamenti</h2>
+      <div class="ca-two">
+        <dl class="ca-dl">
+          <dt>B+ · GND</dt><dd>Alimentazione 12 V. B+ al positivo della batteria con un fusibile il più vicino possibile alla batteria; GND al telaio con un cavo corto. Valore del fusibile e sezione del cavo: dal manuale del prodotto.</dd>
+          <dt>ACC · REM</dt><dd>ACC è il filo che accende l'apparecchio insieme alla radio. REM (o AMP, POWER AMP) è l'uscita che a sua volta accende gli amplificatori collegati.</dd>
+          <dt>Ingressi alto livello</dt><dd>Si collegano ai cavi degli altoparlanti originali: il DSP legge il segnale già amplificato dalla radio. Così la radio resta al suo posto, con comandi al volante e funzioni dell'auto.</dd>
+          <dt>RCA (basso livello)</dt><dd>Segnale non amplificato tra processore e amplificatori, o da una sorgente. Più canali RCA = più vie che si possono amplificare a parte.</dd>
+        </dl>
+        <dl class="ca-dl">
+          <dt>Ottico · coassiale</dt><dd>Audio digitale da un lettore Hi-Res al processore, fino a 192 kHz / 24 bit sui modelli che lo indicano.</dd>
+          <dt>Ethernet 100BASE-T1</dt><dd>Rete audio digitale di alcune auto recenti. Solo l'AE280, per BMW Serie G con impianto Harman Kardon.</dd>
+          <dt>Ponte (BLT)</dt><dd>Due canali uniti in uno solo, per dare più potenza a un woofer o a un subwoofer. Solo sulle uscite indicate in scheda.</dd>
+          <dt>USB · Bluetooth</dt><dd>USB per la taratura da PC e, con OTG, per lo smartphone. Bluetooth per la musica e, su alcuni modelli, per l'app.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band ca-band ca-alt">
+    <div class="wrap">
+      <h2 class="ca-h2">Cosa si regola nel DSP</h2>
+      <ol class="steps ca-steps">
+        <li><b>Crossover</b> Ogni altoparlante riceve solo le frequenze che sa riprodurre: alti al tweeter, medi e bassi al midwoofer, bassissimi al subwoofer.</li>
+        <li><b>Ritardo</b> In auto gli altoparlanti sono a distanze diverse da chi ascolta. Il ritardo per canale fa arrivare i suoni insieme e mette l'immagine al centro.</li>
+        <li><b>Equalizzazione</b> Corregge i picchi e i buchi dovuti all'abitacolo, canale per canale (fino a 31 bande sui modelli che lo indicano).</li>
+        <li><b>Fase e livelli</b> Fase per accordare le vie tra loro, livello di ogni canale per bilanciare tweeter, midwoofer e subwoofer.</li>
+      </ol>
+      <p class="ca-p ca-note">La taratura si fa con il software Goldhorn su PC Windows; per una regolazione precisa serve un microfono di misura.</p>
+    </div>
+  </section>
+
+  <section class="band ca-band">
+    <div class="wrap">
+      <h2 class="ca-h2">Quale serve</h2>
+      <div class="ca-table"><table>
+        <tr><th>Situazione</th><th>Apparecchio</th></tr>
+        <tr><td>Radio originale, si cambiano altoparlanti anteriori e posteriori, nessun amplificatore</td><td><strong>DSP amplificato</strong> a 4 o 8 canali (DSPA 206, DSPA 406, DSPA 816 PRO)</td></tr>
+        <tr><td>Come sopra, più un subwoofer</td><td>DSP amplificato + subwoofer attivo sull'uscita RCA, oppure amplificatore per il subwoofer</td></tr>
+        <tr><td>Impianto originale multicanale (molti altoparlanti)</td><td>DSP amplificato con molti ingressi alto livello (DSPA 1216 Plus, DSPA 2416 Ultra)</td></tr>
+        <tr><td>BMW Serie G con Harman Kardon</td><td>AE280, plug &amp; play sulla rete Ethernet dell'auto</td></tr>
+        <tr><td>Impianto di fascia alta con amplificatori separati</td><td>Processore DSP (DSP 10, DSP16 Ultra) + amplificatori Virtuoso</td></tr>
+        <tr><td>Serve anche una sorgente Hi-Res</td><td>Lettore Hi-Res verso il processore, oppure un lettore con DSP o con DSP amplificato</td></tr>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="band band-list" id="prodotti">
+    <div class="wrap">
+      <h2 class="ca-h2">Prodotti</h2>
+<!-- LISTA -->
+<div class="filters" data-target="#griglia"><div class="chips"><button class="chip is-on" data-f="cat" data-v="*">Tutti</button><button class="chip" data-f="cat" data-v="R">Lettori Hi-Res <small>3</small></button><button class="chip" data-f="cat" data-v="Q">Lettori con DSP <small>3</small></button><button class="chip" data-f="cat" data-v="U">Lettori con DSP amplificato <small>3</small></button><button class="chip" data-f="cat" data-v="D">DSP amplificati <small>6</small></button><button class="chip" data-f="cat" data-v="X">Processori DSP <small>2</small></button><button class="chip" data-f="cat" data-v="V">Amplificatori <small>2</small></button></div><div class="chips chips-brand"><button class="chip is-on" data-f="brand" data-v="*">Tutti i marchi</button><button class="chip" data-f="brand" data-v="Goldhorn">Goldhorn</button></div><p class="count"><span>19</span> prodotti</p></div><div class="pgrid" id="griglia">
+<article class="pcard reveal" data-cat="D" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-ae280.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/goldhorn-ae280-fronte-retro.jpg" alt="Due Goldhorn AE280 neri visti dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">AE280</span><span class="pcard-sub">DSP amplificati</span><ul class="pcard-keys"><li>DSP amplificato · Ethernet 100BASE-T1</li><li>12 × 80 W + 4 × 150 W / 4 Ω max</li><li>BMW Serie G Harman Kardon</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-ae280" data-brand="Goldhorn" data-model="AE280" data-img="https://www.extrasound.it/wp-content/uploads/goldhorn-ae280-fronte-retro.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="X" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dsp-10.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/GoldHornAudio-DSP-10.jpg" alt="Due Goldhorn DSP 10 neri, lato uscite RCA e lato connettori" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSP 10</span><span class="pcard-sub">Processori DSP</span><ul class="pcard-keys"><li>Processore DSP · 10 canali</li><li>8 ingressi alto livello</li><li>10 uscite RCA · Bluetooth 5.0</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dsp-10" data-brand="Goldhorn" data-model="DSP 10" data-img="https://www.extrasound.it/wp-content/uploads/GoldHornAudio-DSP-10.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="X" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dsp16-ultra.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-uscite-rca.jpg" alt="Goldhorn DSP16 Ultra nero dal lato delle 16 uscite RCA" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSP16 Ultra</span><span class="pcard-sub">Processori DSP</span><ul class="pcard-keys"><li>Processore DSP · ADI 3 core</li><li>16 ingressi alto livello</li><li>16 uscite RCA · 2 DAC ES9038Pro</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dsp16-ultra" data-brand="Goldhorn" data-model="DSP16 Ultra" data-img="https://www.extrasound.it/wp-content/uploads/goldhorn-dsp16-ultra-uscite-rca.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="D" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dspa-1216-plus.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg" alt="Due Goldhorn DSPA 1216 Plus neri visti dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSPA 1216 Plus</span><span class="pcard-sub">DSP amplificati</span><ul class="pcard-keys"><li>DSP amplificato · 24 canali in uscita</li><li>8 × 80 W + 4 × 150 W / 4 Ω max</li><li>16 alto livello · ottico · coassiale</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dspa-1216-plus" data-brand="Goldhorn" data-model="DSPA 1216 Plus" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="D" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dspa-206.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSP206.jpg" alt="Goldhorn DSPA 206 nero visto dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSPA 206</span><span class="pcard-sub">DSP amplificati</span><ul class="pcard-keys"><li>DSP amplificato · classe AB</li><li>4 × 50 W / 4 Ω max</li><li>4 alto livello · 2 RCA · 6 RCA out</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dspa-206" data-brand="Goldhorn" data-model="DSPA 206" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSP206.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="D" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dspa-2416-ultra.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/goldhorn-dspa-2416-ultra-fronte.jpg" alt="Goldhorn DSPA 2416 Ultra nero visto di fronte con le 16 uscite RCA" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSPA 2416 Ultra</span><span class="pcard-sub">DSP amplificati</span><ul class="pcard-keys"><li>DSP amplificato · 36 canali DSP</li><li>20 × 80 W + 4 × 150 W / 4 Ω max</li><li>24 alto livello · 16 RCA</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dspa-2416-ultra" data-brand="Goldhorn" data-model="DSPA 2416 Ultra" data-img="https://www.extrasound.it/wp-content/uploads/goldhorn-dspa-2416-ultra-fronte.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="D" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dspa-406-v2.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg" alt="Goldhorn DSPA 406 nero visto dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSPA 406 V2.0</span><span class="pcard-sub">DSP amplificati</span><ul class="pcard-keys"><li>DSP amplificato · EQ 31 bande</li><li>4 × 65 W / 4 Ω max · classe AB</li><li>4 alto livello · 4 RCA · USB-OTG</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dspa-406-v2" data-brand="Goldhorn" data-model="DSPA 406 V2.0" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="D" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-dspa-816-pro.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-816-PRO.jpg" alt="Goldhorn DSPA 816 PRO nero visto dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">DSPA 816 PRO</span><span class="pcard-sub">DSP amplificati</span><ul class="pcard-keys"><li>DSP amplificato · EQ 31 bande</li><li>8 × 80 W / 4 Ω max · classe D</li><li>Ottico · coassiale · 8 RCA out</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-dspa-816-pro" data-brand="Goldhorn" data-model="DSPA 816 PRO" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-816-PRO.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="R" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p1.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P1.jpg" alt="Goldhorn P1 color oro rosa visto di tre quarti" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P1</span><span class="pcard-sub">Lettori Hi-Res</span><ul class="pcard-keys"><li>Lettore Hi-Res · DAC AKM AK4490</li><li>4 ingressi alto livello · 2 AUX</li><li>Uscite ottica e coassiale</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p1" data-brand="Goldhorn" data-model="P1" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P1.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="Q" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p1-dsp.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSP.jpg" alt="Goldhorn P1 DSP nero, lato uscite RCA e lato porte USB" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P1 DSP</span><span class="pcard-sub">Lettori con DSP</span><ul class="pcard-keys"><li>Lettore Hi-Res con DSP</li><li>4 ingressi alto livello · USB-OTG</li><li>8 uscite RCA · Bluetooth 5.0</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p1-dsp" data-brand="Goldhorn" data-model="P1 DSP" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSP.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="U" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p1-dspa.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSPA.jpg" alt="Goldhorn P1 DSPA color oro rosa, lato connettori e lato USB" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P1 DSPA</span><span class="pcard-sub">Lettori con DSP amplificato</span><ul class="pcard-keys"><li>Lettore con DSP amplificato</li><li>DSP 10 canali · 4 canali amplificati</li><li>6 RCA · Bluetooth 5.0</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p1-dspa" data-brand="Goldhorn" data-model="P1 DSPA" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P1-DSPA.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="Q" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p2-dsp-pro-v2.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO.jpg" alt="Goldhorn P2 DSP PRO color oro rosa, lato uscite RCA e lato porte USB" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P2 DSP PRO V2.0</span><span class="pcard-sub">Lettori con DSP</span><ul class="pcard-keys"><li>Lettore con DSP · 6 DAC ESS ES9038Q2M</li><li>8 ingressi alto livello · 2 AUX · ottico</li><li>12 uscite RCA · EQ 31 bande</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p2-dsp-pro-v2" data-brand="Goldhorn" data-model="P2 DSP PRO V2.0" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSP-PRO.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="U" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p2-dspa-pro.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO.jpg" alt="Goldhorn P2 DSPA PRO rosso visto di tre quarti" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P2 DSPA PRO</span><span class="pcard-sub">Lettori con DSP amplificato</span><ul class="pcard-keys"><li>Lettore con DSP · EQ 31 bande</li><li>8 × 80 W / 4 Ω max · classe D</li><li>8 alto livello · 8 RCA · Bluetooth 5.0</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p2-dspa-pro" data-brand="Goldhorn" data-model="P2 DSPA PRO" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-DSPA-PRO.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="R" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p2-pro.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO.jpg" alt="Goldhorn P2 PRO nero, lato uscite RCA e lato porte USB" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P2 PRO</span><span class="pcard-sub">Lettori Hi-Res</span><ul class="pcard-keys"><li>Lettore DSD256 · 2 DAC AKM AK4493</li><li>4 ingressi alto livello · 2 AUX</li><li>6 RCA · ottica · coassiale</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p2-pro" data-brand="Goldhorn" data-model="P2 PRO" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P2-PRO.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="U" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p3-dspa-plus.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS.jpg" alt="Goldhorn P3 DSPA PLUS rosso con alette di raffreddamento" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P3 DSPA PLUS</span><span class="pcard-sub">Lettori con DSP amplificato</span><ul class="pcard-keys"><li>Lettore con DSP · 20 canali</li><li>8 × 80 W + 2 × 150 W / 4 Ω max</li><li>12 alto livello · 12 RCA</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p3-dspa-plus" data-brand="Goldhorn" data-model="P3 DSPA PLUS" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-DSPA-PLUS.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="R" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p3-plus.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS.jpg" alt="Goldhorn P3 PLUS nero, lato uscite RCA e lato porte USB" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P3 PLUS</span><span class="pcard-sub">Lettori Hi-Res</span><ul class="pcard-keys"><li>Lettore DSD256 · DAC ESS ES9028Pro</li><li>4 ingressi alto livello · 11–16 V</li><li>2 RCA · ottica · coassiale</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p3-plus" data-brand="Goldhorn" data-model="P3 PLUS" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="Q" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-p5-dsp-ultra.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/Goldhorn-P5-DSP-ULTRA.jpg" alt="Goldhorn P5 DSP Ultra nero, lato delle 16 uscite RCA e lato degli ingressi" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">P5 DSP Ultra</span><span class="pcard-sub">Lettori con DSP</span><ul class="pcard-keys"><li>Lettore con DSP · 2 DAC ES9038Pro</li><li>16 ingressi alto livello · 2 AUX</li><li>16 uscite RCA · 11–16 V</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-p5-dsp-ultra" data-brand="Goldhorn" data-model="P5 DSP Ultra" data-img="https://www.extrasound.it/wp-content/uploads/Goldhorn-P5-DSP-ULTRA.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="V" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-virtuoso-v4-145ab.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg" alt="Due Goldhorn Virtuoso V4.145AB neri visti dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">Virtuoso V4.145AB</span><span class="pcard-sub">Amplificatori</span><ul class="pcard-keys"><li>4 canali · classe AB</li><li>4 × 145 W / 4 Ω · 14,4 V</li><li>11–16 V · S/N &gt; 105 dB(A)</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-virtuoso-v4-145ab" data-brand="Goldhorn" data-model="Virtuoso V4.145AB" data-img="https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg">Aggiungi alla lista</button></article>
+<article class="pcard reveal" data-cat="V" data-brand="Goldhorn" data-linea=""><a class="pcard-link" href="scheda-goldhorn-virtuoso-v6-130ab.html"><span class="pcard-img"><img src="https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg" alt="Due Goldhorn Virtuoso V6.130AB neri visti dai due lati" width="1000" height="1000" loading="lazy"></span><span class="pcard-brand">Goldhorn</span><span class="pcard-name">Virtuoso V6.130AB</span><span class="pcard-sub">Amplificatori</span><ul class="pcard-keys"><li>6 canali · classe AB</li><li>6 × 130 W / 4 Ω · 14,4 V</li><li>11–16 V · S/N &gt; 105 dB(A)</li></ul></a><button class="pcard-add" type="button" data-add data-slug="goldhorn-virtuoso-v6-130ab" data-brand="Goldhorn" data-model="Virtuoso V6.130AB" data-img="https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg">Aggiungi alla lista</button></article>
+</div>
+<!-- /LISTA -->
+    </div>
+  </section>
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand">
+      <a class="logo logo-sm" href="index.html" aria-label="Extrasound B2B, home"><img src="https://www.extrasound.it/wp-content/uploads/logo-rosso-bianco-extrasound.png" alt="Extrasound" width="500" height="76"><span class="logo-b2b">B2B</span></a>
+      <p>Progetto, fornitura e installazione di impianti hi-fi, multiroom e home cinema su misura, a cura di Extrasound.</p>
+      <a class="btn btn-sm" href="richiesta.html">Richiedi preventivo</a>
+    </div>
+    <div class="footer-col">
+      <p class="footer-head">Contatti</p>
+      <p>Via Archimede, 605<br>47521 Cesena (FC) – Italia</p>
+      <p>Tel. <a href="tel:+390547645626">+390547645626</a><br><a href="mailto:info@extrasound.it">info@extrasound.it</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-head">Prodotti</p>
+      <p><a href="elettroniche.html">Elettroniche</a><br><a href="elettroniche.html#linea=Z">· uscita a impedenza</a><br><a href="elettroniche.html#linea=V">· uscita a tensione costante 70/100 V</a><br><a href="diffusori.html">Diffusori</a><br><a href="diffusori.html#linea=Z">· a impedenza</a><br><a href="diffusori.html#linea=V">· a tensione costante 70/100 V</a><br><a href="sorgenti.html">Sorgenti</a><br><a href="caraudio.html">Car audio</a><br><a href="impianti.html">Impianti tipo</a></p>
+      <p class="footer-head">Negozio online</p>
+      <p><a href="https://www.extrasound.it/">Torna al sito B2C</a></p>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p><strong>EXTRASOUND Srl</strong> · Via Archimede, 605 · 47521 Cesena (FC) · Partita IVA IT04436860409 · CCIAA Forlì-Cesena REA FO411761 · Capitale sociale € 3.900,00 i.v.</p>
+    <p><a href="https://www.extrasound.it/privacy-policy" target="_blank" rel="noopener">Privacy policy</a> · <a href="https://www.extrasound.it/utilizzo-dei-cookies" target="_blank" rel="noopener">Utilizzo dei cookies</a> · <a href="https://www.extrasound.it/condizioni-generali" target="_blank" rel="noopener">Condizioni generali</a></p>
+  </div>
+</footer>
+<!-- /FOOTER -->
+
+<script src="assets/js/site.js?v=25" defer></script>
+</body>
+</html>

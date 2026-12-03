@@ -120,3 +120,10 @@ Questa cartella non viene pubblicata (GitHub Pages ignora le cartelle che inizia
 - `genera_schede.py` scrive `prodotti.json` (slug → "Marca Modello"), pubblicato su https://b2b.extrasound.it/prodotti.json.
 - Lo snippet 45 accetta solo prodotti presenti in quell'elenco e usa quei nomi (cache 6 ore, ricarica subito se arriva uno slug nuovo).
 - Nessuna email al cliente (decisione del 30/11/2026): la richiesta arriva solo a info@extrasound.it.
+
+## Car audio (03/12/2026)
+- Pagina `caraudio.html`: spiegazioni, schema SVG dell'impianto e elenco (tra `<!-- LISTA -->`).
+- Dati: `_strumenti/marchi_caraudio.py` (Goldhorn, 19 prodotti, tipo `caraudio`). Eseguirlo due volte: la seconda risolve i collegamenti tra schede.
+- Categorie: R lettori Hi-Res, Q lettori con DSP, U lettori con DSP amplificato, D DSP amplificati, X processori DSP, V amplificatori.
+- Fonti: goldhornaudio.com (pagine prodotto, manuali P5 DSP Ultra e P3 Plus, PDF software DSPA). goldhornaudio.eu NON si usa: contraddice il produttore.
+- Extrasound chiama "Virtuoso V4.150AB" il modello che Goldhorn chiama V4.145AB (4 × 145 W): sulle schede B2B si usa il nome Goldhorn.

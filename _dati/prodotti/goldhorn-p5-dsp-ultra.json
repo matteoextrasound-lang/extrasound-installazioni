@@ -1,0 +1,176 @@
+{
+ "id": 40008,
+ "slug": "goldhorn-p5-dsp-ultra",
+ "model": "P5 DSP Ultra",
+ "cat": "Q",
+ "tipo_label": "Lettore Hi-Res con DSP",
+ "meta": "Goldhorn P5 DSP Ultra: lettore Hi-Res e DSP a 16 canali, 16 ingressi alto livello, 16 uscite RCA, 11–16 V. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore con DSP · 2 DAC ES9038Pro",
+  "16 ingressi alto livello · 2 AUX",
+  "16 uscite RCA · 11–16 V"
+ ],
+ "righe": [
+  "Lettore con DSP",
+  "Processore per impianti multivia",
+  "303 × 231 × 50 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P5 DSP Ultra</strong> è il lettore con DSP di punta Goldhorn: 16 ingressi alto livello per sistemi originali multicanale e 16 uscite RCA verso gli amplificatori.",
+  "DSP ADI a tre core a 295 MHz, due DAC ES9038Pro, ritardi a passi di 0,005 ms; alimentazione 11–16 V."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "DSP ADI a 3 core, 295 MHz; campionamento interno fino a 192 kHz.",
+    "2 DAC ES9038Pro (32 bit / 768 kHz PCM); clock a femtosecondi.",
+    "Ritardo regolabile a passi di 0,005 ms.",
+    "Chip Goldhorn GHA2000.",
+    "Alimentazione 11–16 V; 303 × 231 × 50 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "16 ingressi alto livello, 16 Vrms massimi, impedenza 6 Ω.",
+    "2 ingressi AUX, 3 Vrms massimi.",
+    "AUX IN15–16 e alto livello IN15–16 non si usano insieme."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "16 uscite RCA, 11 Vp-p (4 Vrms) / 47 kΩ.",
+    "Terminale POWER AMP per comandare gli amplificatori esterni."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V6.130AB",
+   "link": "scheda-goldhorn-virtuoso-v6-130ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "6 × 130 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V4.145AB",
+   "link": "scheda-goldhorn-virtuoso-v4-145ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v4-150ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V4.145AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "4 × 145 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto multivia con amplificatori esterni",
+   "apparecchio": "P5 DSP Ultra",
+   "voci": [
+    "Il segnale della radio originale entra dagli ingressi alto livello, il processore divide le vie.",
+    "16 uscite RCA: fino a 8 coppie di canali verso gli amplificatori."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "Modo ACC: segnale di accensione della radio. Modo HOST: il lettore si accende col segnale amplificato su IN 1+/IN 1−."
+    ],
+    [
+     "Ingressi",
+     "Fino a 16 cavi dell'impianto originale sugli ingressi alto livello; IN 1+/IN 1− servono anche per l'accensione in modo HOST."
+    ],
+    [
+     "Uscite",
+     "16 uscite RCA verso gli amplificatori, una coppia per via."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p5-dsp-ultra-processore-player-hi-res-16-canali-con-doppi-dac-es9038pro-dsp-tri-core-e-clock-femtosecondo",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P5 DSP Ultra",
+   "url": "https://www.goldhornaudio.com/product/dsd-with-dsp/p5dspultra.html"
+  },
+  {
+   "label": "manuale Goldhorn P5 DSP Ultra",
+   "url": "https://www.goldhornaudio.com/zb_users/upload/2024/07/202407051720233942365615.pdf"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P5-DSP-ULTRA.jpg",
+  "alt": "Goldhorn P5 DSP Ultra nero, lato delle 16 uscite RCA e lato degli ingressi"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P5-DSP-ULTRA.jpg",
+  "alt": "Goldhorn P5 DSP Ultra visto dai due lati",
+  "caption": "Accensione ACC oppure HOST dal segnale sugli ingressi alto livello."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P5-DSP-ULTRA.jpg",
+  "alt": "Goldhorn P5 DSP Ultra, pannelli con uscite RCA e ingressi",
+  "titolo": "Connessioni",
+  "caption": "B+, GND, ACC, POWER AMP; 16 ingressi alto livello, 2 AUX, 16 uscite RCA."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P5-DSP-ULTRA-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P5 DSP Ultra",
+   "caption": "Disegno quotato: 303 × 231 × 50 mm"
+  }
+ ]
+}

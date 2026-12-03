@@ -1,0 +1,173 @@
+{
+ "id": 40582,
+ "slug": "goldhorn-p3-plus",
+ "model": "P3 PLUS",
+ "cat": "R",
+ "tipo_label": "Lettore Hi-Res car audio",
+ "meta": "Goldhorn P3 PLUS: lettore DSD256 per auto con DAC ESS ES9028Pro, alimentazione 11–16 V, uscite RCA e digitali. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "Lettore DSD256 · DAC ESS ES9028Pro",
+  "4 ingressi alto livello · 11–16 V",
+  "2 RCA · ottica · coassiale"
+ ],
+ "righe": [
+  "Lettore Hi-Res",
+  "Sorgente per un processore",
+  "217 × 170 × 43 mm"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn P3 PLUS</strong> è un lettore Hi-Res per l'auto con DAC ESS ES9028Pro e decodifica DSD256 in hardware.",
+  "Alimentazione 11–16 V con accensione dal segnale ACC della radio; uscite RCA, ottica e coassiale verso il processore."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "DAC ESS ES9028Pro (32 bit / 768 kHz PCM), clock a femtosecondi.",
+    "Operazionale Texas Instruments OPA1612.",
+    "Decodifica DSD256 in hardware.",
+    "Alimentazione 11–16 V; accensione ACC.",
+    "217 × 170 × 43 mm."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "4 ingressi alto livello (SL, SR, FL, FR), 10 Vrms massimi."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "2 uscite RCA, 11,2 Vp-p (4 Vrms).",
+    "1 uscita ottica e 1 coassiale fino a 192 kHz / 24 bit.",
+    "1 uscita video CVBS (NTSC).",
+    "Terminale AMP per comandare gli amplificatori esterni."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Ingressi digitali ottico e coassiale.",
+    "8 × 80 W + 4 × 150 W / 4 Ω max."
+   ]
+  },
+  {
+   "titolo": "Goldhorn DSPA 816 PRO",
+   "link": "scheda-goldhorn-dspa-816-pro.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-816-PRO.jpg",
+   "alt": "Goldhorn DSPA 816 PRO nero visto dai due lati",
+   "voci": [
+    "Ingressi ottico e coassiale fino a 192 kHz / 24 bit.",
+    "8 × 80 W / 4 Ω max."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Sorgente per un impianto multivia",
+   "apparecchio": "Processore DSP",
+   "voci": [
+    "Autoradio originale sugli ingressi alto livello; uscita digitale verso il processore.",
+    "Schema Goldhorn nelle immagini qui sotto."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi degli altoparlanti originali sugli ingressi alto livello SL, SR, FL, FR."
+    ],
+    [
+     "Uscite",
+     "Ottica o coassiale verso il processore; RCA L/R in alternativa."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-p3-plus-player-digitale-hi-res-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn P3 Plus",
+   "url": "https://www.goldhornaudio.com/product/dsd-player-only/p3plus.html"
+  },
+  {
+   "label": "manuale Goldhorn P3 Plus",
+   "url": "https://www.goldhornaudio.com/zb_users/upload/2024/07/202407051720234600748570.pdf"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS.jpg",
+  "alt": "Goldhorn P3 PLUS nero, lato uscite RCA e lato porte USB"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS.jpg",
+  "alt": "Goldhorn P3 PLUS nero visto dai due lati",
+  "caption": "Tasto RST per il reset; LED PWR blu quando il lettore è pronto."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS.jpg",
+  "alt": "Goldhorn P3 PLUS, pannelli con uscite e porte",
+  "titolo": "Connessioni",
+  "caption": "B+, GND, ACC e AMP; ingressi alto livello SL/SR/FL/FR; uscite RCA, ottica, coassiale e video."
+ },
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS-dimensioni.jpg",
+   "alt": "Disegno quotato del Goldhorn P3 PLUS",
+   "caption": "Disegno quotato: 217 × 170 × 43 mm"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-P3-PLUS-schema.jpg",
+   "alt": "Schema del Goldhorn P3 PLUS con autoradio originale, processore esterno e impianto multivia",
+   "caption": "Schema Goldhorn: autoradio originale, processore e impianto multivia"
+  }
+ ]
+}

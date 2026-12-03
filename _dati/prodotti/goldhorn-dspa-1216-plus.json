@@ -1,0 +1,167 @@
+{
+ "id": 41063,
+ "slug": "goldhorn-dspa-1216-plus",
+ "model": "DSPA 1216 Plus",
+ "cat": "D",
+ "tipo_label": "DSP amplificato",
+ "meta": "Goldhorn DSPA 1216 Plus: DSP amplificato 8 × 80 W + 4 × 150 W / 4 Ω max, 16 ingressi alto livello, 16 uscite RCA. Collegamenti e schemi per l'installatore.",
+ "chiave": [
+  "DSP amplificato · 24 canali in uscita",
+  "8 × 80 W + 4 × 150 W / 4 Ω max",
+  "16 alto livello · ottico · coassiale"
+ ],
+ "righe": [
+  "DSP amplificato",
+  "Impianti multicanale su radio originale",
+  "1100 W totali"
+ ],
+ "intro": [
+  "Il <strong>Goldhorn DSPA 1216 Plus</strong> è un DSP amplificato con 12 uscite alto livello (8 × 80 W e 4 × 150 W / 4 Ω massimi, 1100 W totali) e 16 uscite RCA.",
+  "16 ingressi alto livello per i sistemi originali multicanale, 2 AUX, ottico, coassiale e Bluetooth; le uscite I/J e K/L si possono unire a ponte (BLT)."
+ ],
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "24 canali in uscita; 1100 W totali.",
+    "8 × 80 W + 4 × 150 W / 4 Ω massimi.",
+    "Uscite I/J e K/L collegabili a ponte (BLT) dal software.",
+    "Taratura da software Goldhorn su PC."
+   ]
+  },
+  {
+   "titolo": "Ingressi",
+   "voci": [
+    "16 ingressi alto livello.",
+    "2 ingressi AUX.",
+    "Ottico e coassiale; Bluetooth.",
+    "RCA IN15–16 e alto livello IN15–16 non si usano insieme."
+   ]
+  },
+  {
+   "titolo": "Uscite",
+   "voci": [
+    "12 uscite alto livello amplificate (OutA–OutL).",
+    "16 uscite RCA (OutA–OutP)."
+   ]
+  }
+ ],
+ "collega": [
+  {
+   "titolo": "Autoradio originale",
+   "icona": "sorgente",
+   "voci": [
+    "Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
+    "In alternativa ingressi RCA o digitali da una sorgente dedicata."
+   ]
+  },
+  {
+   "titolo": "Altoparlanti",
+   "icona": "diffusore",
+   "voci": [
+    "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Goldhorn Virtuoso V6.130AB",
+   "link": "scheda-goldhorn-virtuoso-v6-130ab.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/goldhorn-virtuoso-v6-130ab-fronte-retro.jpg",
+   "alt": "Due Goldhorn Virtuoso V6.130AB neri visti dai due lati",
+   "voci": [
+    "Ingressi RCA con regolazione del guadagno per ogni canale.",
+    "6 × 130 W / 4 Ω a 14,4 V."
+   ]
+  },
+  {
+   "titolo": "Taratura",
+   "icona": "app",
+   "voci": [
+    "Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).",
+    "Per una taratura precisa si usa un microfono di misura."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto su radio originale",
+   "apparecchio": "DSPA 1216 Plus",
+   "voci": [
+    "Ingressi alto livello dai cavi degli altoparlanti originali.",
+    "8 canali da 80 W per le vie anteriori e posteriori; i canali da 150 W, anche a ponte, per il subwoofer."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · tweeter e midwoofer"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Messa in servizio",
+   "passi": [
+    [
+     "Alimentazione",
+     "B+ al polo positivo della batteria con fusibile vicino alla batteria (valore nel manuale del prodotto, da confermare); GND al telaio su un punto pulito e vicino."
+    ],
+    [
+     "Accensione",
+     "ACC al segnale di accensione della radio (remote); su alcuni modelli l'accensione può avvenire dal segnale sugli ingressi alto livello."
+    ],
+    [
+     "Ingressi",
+     "Cavi dell'impianto originale sui 16 ingressi alto livello; lettore Hi-Res su ottico o coassiale."
+    ],
+    [
+     "Uscite",
+     "12 uscite amplificate agli altoparlanti; 16 RCA verso amplificatori aggiuntivi."
+    ],
+    [
+     "Amplificatori esterni",
+     "Il terminale di comando amplificatori accende gli amplificatori collegati alle uscite RCA."
+    ],
+    [
+     "Taratura",
+     "Crossover, ritardi, fase ed equalizzazione da software Goldhorn, poi verifica d'ascolto in auto."
+    ]
+   ]
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/goldhorn-dspa-1216-plus-amplificatore-dsp-multicanale-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Goldhorn DSPA 1216 Plus",
+   "url": "https://www.goldhornaudio.com/product/dsp-amplifier/dspa1216plus.html"
+  },
+  {
+   "label": "software DSPA 1216 Plus (Goldhorn)",
+   "url": "https://www.goldhornaudio.com/zb_users/upload/2024/11/202411201732170735398405.pdf"
+  }
+ ],
+ "brand": "Goldhorn",
+ "tipo": "caraudio",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "lato_titolo": "Cosa si collega",
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+  "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati"
+ },
+ "gui": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus-laterale.jpg",
+  "alt": "Goldhorn DSPA 1216 Plus di tre quarti con uscite RCA, ingressi digitali e porte USB",
+  "caption": "Ingressi digitali ottico e coassiale sul pannello."
+ },
+ "retro": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+  "alt": "Goldhorn DSPA 1216 Plus, lato delle 16 uscite RCA e lato opposto",
+  "titolo": "Connessioni",
+  "caption": "16 uscite RCA, ingressi digitali, porte USB e connettori alto livello."
+ }
+}

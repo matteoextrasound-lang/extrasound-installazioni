@@ -476,3 +476,54 @@ body:has(.main-menu.open) .lista-dock{display:none}
 .lb-next{right:12px;top:50%;transform:translateY(-50%)}
 .lb-n{position:absolute;top:24px;left:20px;color:#aaa;font:500 13px var(--sans)}
 @media(max-width:600px){.lb-prev,.lb-next{top:auto;bottom:16px;transform:none}.lb-img{max-height:calc(100vh - 190px)}}
+
+/* ---------- Car audio: pagina con spiegazioni ---------- */
+.filters{scroll-margin-top:96px}
+.ca-band{padding:clamp(40px,6vw,72px) 0}
+.ca-alt{background:#f6f6f6}
+.ca-h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,3.8vw,46px);text-transform:uppercase;line-height:1.02;letter-spacing:.01em;color:#111;margin-bottom:14px}
+.band-list .ca-h2{margin-bottom:22px}
+.ca-p{max-width:760px;font-size:15.5px;line-height:1.65;color:#444;margin-bottom:22px}
+.ca-note{margin:18px 0 0;font-size:14.5px}
+.ca-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter)}
+.ca-diag{display:block;width:100%;min-width:720px;height:auto;font-family:Inter,sans-serif}
+.ca-diag .box{fill:#fff;stroke:#111;stroke-width:1.6}
+.ca-diag .dev{fill:#161616;stroke:#000}
+.ca-diag .led{fill:#e3171f}
+.ca-diag .pole{fill:#e3171f}.ca-diag .pole.neg{fill:#111}
+.ca-diag .scr{fill:#2b2b2b}.ca-diag .kn{fill:#ddd;stroke:#999}
+.ca-diag .fuse{fill:#fff;stroke:#e3171f;stroke-width:2}.ca-diag .fz{stroke:#e3171f;stroke-width:2;fill:none}
+.ca-diag .t{font-size:15px;font-weight:600;fill:#111;text-anchor:middle}
+.ca-diag .s{font-size:12.5px;fill:#555;text-anchor:middle}
+.ca-diag .l{text-anchor:start}
+.ca-diag .tw{font-size:17px;font-weight:600;fill:#fff;text-anchor:middle}
+.ca-diag .sw{font-size:12.5px;fill:#bbb;text-anchor:middle}
+.ca-diag .lbl{font-size:12.5px;font-weight:600;fill:#111}.ca-diag .lbl.red{fill:#e3171f;font-size:14px}
+.ca-diag .pw{fill:none;stroke:#e3171f;stroke-width:3}
+.ca-diag .gnd{fill:none;stroke:#111;stroke-width:2}
+.ca-diag .hl{fill:none;stroke:#2c7be5;stroke-width:1.8}
+.ca-diag .acc,.ca-diag .rem{fill:none;stroke:#e39b17;stroke-width:2;stroke-dasharray:6 4}
+.ca-diag .rca{fill:none;stroke:#6b6b6b;stroke-width:2.4}
+.ca-diag .sp{fill:none;stroke:#111;stroke-width:2}
+.ca-diag .usb{fill:none;stroke:#999;stroke-width:2;stroke-dasharray:2 4}
+.ca-diag .spk{fill:#1d1d1d;stroke:#000}.ca-diag .spk-in{fill:#555}
+.ca-legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:13.5px;color:#444}
+.ca-legend i{display:inline-block;width:26px;height:0;border-top:3px solid;vertical-align:middle;margin-right:8px}
+.ca-legend .k-pw{border-color:#e3171f}.ca-legend .k-hl{border-color:#2c7be5;border-top-width:2px}
+.ca-legend .k-acc{border-color:#e39b17;border-top-style:dashed}.ca-legend .k-rca{border-color:#6b6b6b}.ca-legend .k-sp{border-color:#111;border-top-width:2px}
+.ca-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.ca-card{background:#fff;border:1px solid #e6e6e6;border-top:3px solid var(--red);border-radius:10px;padding:20px 18px}
+.ca-card h3{font-family:var(--display);font-weight:500;font-size:22px;text-transform:uppercase;letter-spacing:.04em;color:#111;margin-bottom:8px}
+.ca-card p{font-size:14.5px;line-height:1.6;color:#444}
+.ca-card .ca-ex{margin-top:12px;font-size:13.5px}
+.ca-card a{color:#111;text-decoration-color:var(--red);text-underline-offset:3px}
+.ca-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 40px}
+.ca-dl dt{font-family:var(--display);font-weight:500;font-size:19px;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin-top:14px}
+.ca-dl dd{font-size:14.5px;line-height:1.6;color:#444;margin:2px 0 0}
+.ca-table{overflow-x:auto}
+.ca-table table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;color:#333}
+.ca-table th{text-align:left;font-family:var(--display);font-weight:500;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:#111;border-bottom:2px solid var(--red);padding:10px 12px}
+.ca-table td{border-bottom:1px solid #e6e6e6;padding:12px;vertical-align:top}
+.ca-table td:first-child{width:46%}
+@media(max-width:1000px){.ca-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ca-grid,.ca-two{grid-template-columns:1fr}.ca-table td:first-child{width:auto}}
