@@ -528,24 +528,20 @@ body:has(.main-menu.open) .lista-dock{display:none}
 @media(max-width:1000px){.ca-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.ca-grid,.ca-two{grid-template-columns:1fr}.ca-table td:first-child{width:auto}}
 
-/* Menu Prodotti: Elettroniche e Diffusori con freccia per le sottocategorie */
+/* Menu Prodotti: Elettroniche e Diffusori aprono le sottocategorie (nessun link diretto) */
 .sub-grp{display:flex;flex-direction:column}
-.sub-row{display:flex;align-items:center}
-.sub-row > a{flex:1}
-.sub-exp{flex:none;width:34px;height:34px;display:grid;place-items:center;background:none;border:0;border-radius:8px;color:#bdbdbd;cursor:pointer;transition:background .25s,color .25s}
-.sub-exp:hover,.sub-exp:focus-visible{background:rgba(227,23,31,.12);color:#fff}
-.sub-exp svg{width:11px;height:8px;transition:transform .35s var(--ease)}
-.sub-exp[aria-expanded="true"]{color:var(--red)}
-.sub-exp[aria-expanded="true"] svg{transform:rotate(180deg)}
+.sub-exp{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:none;border:0;cursor:pointer;
+  font:inherit;font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:inherit;text-align:left;
+  padding:10px 14px;border-radius:8px;transition:background .25s,color .25s,padding .3s var(--ease)}
+.sub-exp:hover,.sub-exp:focus-visible{background:rgba(227,23,31,.12);color:#fff;padding-left:20px}
+.sub-exp[aria-current]{color:var(--red)}
+.sub-exp svg{width:11px;height:8px;flex:none;transition:transform .35s var(--ease)}
+.sub-exp[aria-expanded="true"] svg{transform:rotate(180deg);color:var(--red)}
 .sub-3{display:flex;flex-direction:column}
 .sub-3[hidden]{display:none}
 @media (max-width:860px){
-  .sub-grp{align-items:center}
-  .sub-row{justify-content:center;gap:4px}
-  .sub-row > a{flex:none}
-  .sub-exp{width:40px;height:40px}
-  .sub-3{align-items:center}
-}
-@media (max-width:860px){
+  .sub-grp,.sub-3{align-items:center}
+  .sub-exp{width:auto;justify-content:center;gap:10px;font-family:var(--sans);font-size:17px;padding:6px 12px;color:#bdbdbd}
+  .sub-exp:hover,.sub-exp:focus-visible{padding-left:12px}
   .has-sub:hover .submenu,.has-sub:focus-within .submenu,.has-sub.open .submenu{transform:none}
 }

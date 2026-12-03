@@ -38,14 +38,14 @@ def header(page):
       <button class="sub-toggle" aria-expanded="false" aria-controls="sub-prodotti">Prodotti<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
       <div class="submenu" id="sub-prodotti">
         <div class="sub-grp">
-          <div class="sub-row"><a href="elettroniche.html"{cur(page, "elettroniche.html")}>Elettroniche</a><button class="sub-exp" type="button" aria-expanded="false" aria-controls="sg-el" aria-label="Mostra le sottocategorie di Elettroniche"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+          <button class="sub-exp" type="button" aria-expanded="false" aria-controls="sg-el"{cur(page, "elettroniche.html")}>Elettroniche<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           <div class="sub-3" id="sg-el" hidden>
           <a class="sub-2" href="elettroniche.html#linea=Z">Uscita a impedenza</a>
           <a class="sub-2" href="elettroniche.html#linea=V">Uscita a tensione costante 70/100 V</a>
           </div>
         </div>
         <div class="sub-grp">
-          <div class="sub-row"><a href="diffusori.html"{cur(page, "diffusori.html")}>Diffusori</a><button class="sub-exp" type="button" aria-expanded="false" aria-controls="sg-di" aria-label="Mostra le sottocategorie di Diffusori"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+          <button class="sub-exp" type="button" aria-expanded="false" aria-controls="sg-di"{cur(page, "diffusori.html")}>Diffusori<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           <div class="sub-3" id="sg-di" hidden>
           <a class="sub-2" href="diffusori.html#linea=Z">A impedenza</a>
           <a class="sub-2" href="diffusori.html#linea=V">A tensione costante 70/100 V</a>
