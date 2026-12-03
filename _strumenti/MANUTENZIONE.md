@@ -115,3 +115,8 @@ Questa cartella non viene pubblicata (GitHub Pages ignora le cartelle che inizia
 ## Dominio (dal 25/11/2026)
 - Il sito risponde su https://b2b.extrasound.it (file `CNAME` nella radice; record CNAME `b2b` → `matteoextrasound-lang.github.io` su Cloudflare, solo DNS).
 - Il vecchio indirizzo github.io rimanda in automatico al nuovo. Non cancellare il file CNAME.
+
+## Catalogo per il modulo preventivi (dal 03/12/2026)
+- `genera_schede.py` scrive `prodotti.json` (slug → "Marca Modello"), pubblicato su https://b2b.extrasound.it/prodotti.json.
+- Lo snippet 45 accetta solo prodotti presenti in quell'elenco e usa quei nomi (cache 6 ore, ricarica subito se arriva uno slug nuovo).
+- Nessuna email al cliente (decisione del 30/11/2026): la richiesta arriva solo a info@extrasound.it.

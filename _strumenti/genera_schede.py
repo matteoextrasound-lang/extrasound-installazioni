@@ -279,6 +279,9 @@ def main():
         sel.sort(key=lambda p: (p["brand"], p["model"]))
         s = re.sub(r"<!-- LISTA -->.*?<!-- /LISTA -->", lambda _: "<!-- LISTA -->\n" + lista(sel, filtri, nome != "sorgenti.html") + "\n<!-- /LISTA -->", s, flags=re.S)
         f.write_text(s, encoding="utf-8")
+    # catalogo letto dal modulo preventivi di extrasound.it (snippet 45): solo questi prodotti sono accettati
+    cat = {p["slug"]: f'{p["brand"]} {p["model"]}' for p in sorted(prodotti, key=lambda x: x["slug"])}
+    (ROOT / "prodotti.json").write_text(json.dumps(cat, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     print(f"{len(prodotti)} schede generate")
 
 

@@ -41,6 +41,29 @@ function es_b2b_errore( $msg, $code = 400 ) {
 	return new WP_REST_Response( array( 'ok' => false, 'message' => $msg ), $code );
 }
 
+/**
+ * Catalogo ufficiale dei prodotti B2B (slug => "Marca Modello"), pubblicato dal sito in /prodotti.json.
+ * Cache di 6 ore; l'ultima copia valida resta salvata per quando il sito non risponde.
+ * Con $forza = true scarica di nuovo (serve quando arriva un prodotto appena aggiunto).
+ */
+function es_b2b_catalogo( $forza = false ) {
+	$c = $forza ? false : get_transient( 'es_b2b_catalogo' );
+	if ( is_array( $c ) && $c ) {
+		return $c;
+	}
+	$r = wp_remote_get( 'https://b2b.extrasound.it/prodotti.json', array( 'timeout' => 8 ) );
+	if ( ! is_wp_error( $r ) && 200 === (int) wp_remote_retrieve_response_code( $r ) ) {
+		$j = json_decode( wp_remote_retrieve_body( $r ), true );
+		if ( is_array( $j ) && count( $j ) > 10 ) {
+			set_transient( 'es_b2b_catalogo', $j, 6 * HOUR_IN_SECONDS );
+			update_option( 'es_b2b_catalogo_ultimo', $j, false );
+			return $j;
+		}
+	}
+	$u = get_option( 'es_b2b_catalogo_ultimo' );
+	return is_array( $u ) ? $u : array();
+}
+
 function es_b2b_richiesta( WP_REST_Request $req ) {
 	$origin = get_http_origin();
 	if ( $origin && ! in_array( untrailingslashit( $origin ), ES_B2B_ORIGINI, true ) ) {
@@ -88,21 +111,31 @@ function es_b2b_richiesta( WP_REST_Request $req ) {
 	if ( ! is_array( $prodotti ) || ! $prodotti || count( $prodotti ) > 150 ) {
 		return es_b2b_errore( 'Lista prodotti vuota o non valida.' );
 	}
-	$righe = array();
+	// solo prodotti del catalogo ufficiale, con il nome preso dal catalogo (non dal browser)
+	$cat = es_b2b_catalogo();
+	if ( ! $cat ) {
+		return es_b2b_errore( 'Catalogo non disponibile. Riprova tra qualche minuto o scrivi a ' . ES_B2B_DEST . '.', 503 );
+	}
+	$ricaricato = false;
+	$righe      = array();
 	foreach ( $prodotti as $p ) {
 		$slug = isset( $p['slug'] ) ? sanitize_title( $p['slug'] ) : '';
 		$qty  = isset( $p['qty'] ) ? max( 1, min( 999, (int) $p['qty'] ) ) : 1;
-		if ( ! $slug ) {
+		if ( $slug && ! isset( $cat[ $slug ] ) && ! $ricaricato ) {
+			$cat        = es_b2b_catalogo( true );
+			$ricaricato = true;
+		}
+		if ( ! $slug || ! isset( $cat[ $slug ] ) ) {
 			continue;
 		}
 		$righe[] = array(
-			'slug'  => $slug,
-			'nome'  => sanitize_text_field( ( $p['brand'] ?? '' ) . ' ' . ( $p['model'] ?? '' ) ),
-			'qty'   => $qty,
+			'slug' => $slug,
+			'nome' => sanitize_text_field( $cat[ $slug ] ),
+			'qty'  => $qty,
 		);
 	}
 	if ( ! $righe ) {
-		return es_b2b_errore( 'Lista prodotti vuota.' );
+		return es_b2b_errore( 'Nessun prodotto valido nella lista.' );
 	}
 
 	$base = 'https://b2b.extrasound.it/scheda-';
