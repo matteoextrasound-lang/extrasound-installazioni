@@ -527,3 +527,25 @@ body:has(.main-menu.open) .lista-dock{display:none}
 .ca-table td:first-child{width:46%}
 @media(max-width:1000px){.ca-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.ca-grid,.ca-two{grid-template-columns:1fr}.ca-table td:first-child{width:auto}}
+
+/* Menu Prodotti: Elettroniche e Diffusori con freccia per le sottocategorie */
+.sub-grp{display:flex;flex-direction:column}
+.sub-row{display:flex;align-items:center}
+.sub-row > a{flex:1}
+.sub-exp{flex:none;width:34px;height:34px;display:grid;place-items:center;background:none;border:0;border-radius:8px;color:#bdbdbd;cursor:pointer;transition:background .25s,color .25s}
+.sub-exp:hover,.sub-exp:focus-visible{background:rgba(227,23,31,.12);color:#fff}
+.sub-exp svg{width:11px;height:8px;transition:transform .35s var(--ease)}
+.sub-exp[aria-expanded="true"]{color:var(--red)}
+.sub-exp[aria-expanded="true"] svg{transform:rotate(180deg)}
+.sub-3{display:flex;flex-direction:column}
+.sub-3[hidden]{display:none}
+@media (max-width:860px){
+  .sub-grp{align-items:center}
+  .sub-row{justify-content:center;gap:4px}
+  .sub-row > a{flex:none}
+  .sub-exp{width:40px;height:40px}
+  .sub-3{align-items:center}
+}
+@media (max-width:860px){
+  .has-sub:hover .submenu,.has-sub:focus-within .submenu,.has-sub.open .submenu{transform:none}
+}

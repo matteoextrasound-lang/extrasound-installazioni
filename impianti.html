@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=25">
+<link rel="stylesheet" href="assets/css/site.css?v=26">
 <style>
 .sol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);padding:clamp(36px,5vw,60px) 0;border-top:1px solid #e6e6e6}
 .sol:first-child{border-top:0;padding-top:0}
@@ -49,12 +49,20 @@
     <div class="has-sub">
       <button class="sub-toggle" aria-expanded="false" aria-controls="sub-prodotti">Prodotti<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
       <div class="submenu" id="sub-prodotti">
-        <a href="elettroniche.html">Elettroniche</a>
-        <a class="sub-2" href="elettroniche.html#linea=Z">Uscita a impedenza</a>
-        <a class="sub-2" href="elettroniche.html#linea=V">Uscita a tensione costante 70/100 V</a>
-        <a href="diffusori.html">Diffusori</a>
-        <a class="sub-2" href="diffusori.html#linea=Z">A impedenza</a>
-        <a class="sub-2" href="diffusori.html#linea=V">A tensione costante 70/100 V</a>
+        <div class="sub-grp">
+          <div class="sub-row"><a href="elettroniche.html">Elettroniche</a><button class="sub-exp" type="button" aria-expanded="false" aria-controls="sg-el" aria-label="Mostra le sottocategorie di Elettroniche"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+          <div class="sub-3" id="sg-el" hidden>
+          <a class="sub-2" href="elettroniche.html#linea=Z">Uscita a impedenza</a>
+          <a class="sub-2" href="elettroniche.html#linea=V">Uscita a tensione costante 70/100 V</a>
+          </div>
+        </div>
+        <div class="sub-grp">
+          <div class="sub-row"><a href="diffusori.html">Diffusori</a><button class="sub-exp" type="button" aria-expanded="false" aria-controls="sg-di" aria-label="Mostra le sottocategorie di Diffusori"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+          <div class="sub-3" id="sg-di" hidden>
+          <a class="sub-2" href="diffusori.html#linea=Z">A impedenza</a>
+          <a class="sub-2" href="diffusori.html#linea=V">A tensione costante 70/100 V</a>
+          </div>
+        </div>
         <a href="sorgenti.html">Sorgenti</a>
         <a href="caraudio.html">Car audio</a>
       </div>
@@ -181,6 +189,6 @@
   </div>
 </footer>
 <!-- /FOOTER -->
-<script src="assets/js/site.js?v=25" defer></script>
+<script src="assets/js/site.js?v=26" defer></script>
 </body>
 </html>

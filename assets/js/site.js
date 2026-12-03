@@ -33,6 +33,16 @@
     item.addEventListener('keydown', function(e){ if (e.key === 'Escape'){ set(false); btn.focus(); } });
   });
 
+  /* Elettroniche e Diffusori: le sottocategorie si aprono con la freccia */
+  document.querySelectorAll('.sub-exp').forEach(function(b){
+    var box = document.getElementById(b.getAttribute('aria-controls'));
+    b.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', open); box.hidden = !open;
+    });
+  });
+
 
   /* Sezioni: il prodotto scivola dentro quando la sezione entra nello schermo */
   var features = document.querySelectorAll('.feature');
