@@ -1,0 +1,177 @@
+{
+ "id": 55169,
+ "slug": "ciare-cmi160",
+ "brand": "Ciare",
+ "model": "CMI160",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "KG",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer SPL per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CMI160: woofer per auto da 6,5″, 4 Ω, 220 W nominali · 450 W continui. Foro Ø 145 mm, profondità 77,5 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer SPL 6,5″ · 4 Ω",
+  "220 W nominali · 450 W continui",
+  "Foro Ø 145 mm · profondità 77,5 mm"
+ ],
+ "righe": [
+  "Woofer SPL per auto",
+  "Linea SPL (alta pressione sonora)",
+  "Ø 165 mm · foro 145 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CMI160</strong> è un woofer da 6,5″ a 4 Ω della linea SPL (alta pressione sonora) di Ciare: 220 W nominali · 450 W continui, sensibilità 94 dB.",
+  "Ciare indica una cassa reflex da 6 dm³, accordo 67 Hz; con alta sensibilità per impianti ad alta pressione sonora."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cmi160-1000.jpg",
+  "alt": "Ciare CMI160, woofer per auto da 6,5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 165 mm (6,5″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 220 W, continua 450 W.",
+    "Sensibilità 94 dB.",
+    "Risposta 70 Hz – 4 kHz.",
+    "Bobina da 50 mm.",
+    "Cono in fibra di cellulosa trattata.",
+    "Cestello in alluminio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 70 Hz.",
+    "Qts 0,41.",
+    "Vas 7,8 dm³.",
+    "Xmax 4,5 mm.",
+    "Sd 137 cm².",
+    "Carico consigliato da Ciare: cassa reflex da 6 dm³, accordo 67 Hz."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 165 mm.",
+    "Foro sul pannello Ø 145 mm.",
+    "Profondità totale 77,5 mm, flangia e guarnizione 2,5 mm.",
+    "Peso 2,45 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "145 mm",
+  "est": "165 mm",
+  "prof": "75 mm",
+  "prof_tot": "totale 77,5 mm",
+  "nota": "Dati Ciare: foro Ø 145 mm, diametro esterno 165 mm, profondità totale 77,5 mm con flangia e guarnizione da 2,5 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CMI160 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa reflex da 6 dm³, accordo 67 Hz.",
+    "Foro Ø 145 mm; dietro il pannello servono 75 mm (profondità totale 77,5 mm meno flangia 2,5 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 145 mm sul pannello o su un anello adattatore; diametro esterno 165 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 77,5 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cmi160-risposta-1000.jpg",
+   "alt": "Curva di risposta in frequenza del Ciare CMI160",
+   "caption": "Risposta in frequenza, grafico Ciare"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cmi160-impedenza-1000.jpg",
+   "alt": "Curva di impedenza del Ciare CMI160",
+   "caption": "Impedenza, grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cmi160-woofer-6-5-4-ohm-per-car-audio-spl",
+ "fonti": [
+  {
+   "label": "pagina Ciare CMI160",
+   "url": "https://www.ciare.com/en/products/lf-driver/6.5/4/CMI160"
+  }
+ ]
+}

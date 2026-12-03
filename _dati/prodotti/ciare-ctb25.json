@@ -1,0 +1,178 @@
+{
+ "id": 54728,
+ "slug": "ciare-ctb25",
+ "brand": "Ciare",
+ "model": "CTB25",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "TG",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Tweeter SPL per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CTB25: tweeter per auto da 1″, 4 Ω, 150 W nominali · 250 W continui. Foro Ø 44 mm, profondità 41 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Tweeter SPL 1″ · 4 Ω",
+  "150 W nominali · 250 W continui",
+  "Foro Ø 44 mm · profondità 41 mm"
+ ],
+ "righe": [
+  "Tweeter SPL per auto",
+  "Linee Car e SPL",
+  "Ø 58 mm · foro 44 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CTB25</strong> è un tweeter da 1″ a 4 Ω delle linee Car e SPL di Ciare: 150 W nominali · 250 W continui, sensibilità 107 dB.",
+  "Riproduce gli alti (4 kHz – 20 kHz): si usa con un woofer o un midwoofer, con il filtro passa-alto del DSP o un crossover passivo."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-ctb25-1000.jpg",
+  "alt": "Ciare CTB25, tweeter per auto da 1″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 26 mm (1″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 150 W, continua 250 W.",
+    "Sensibilità 107 dB.",
+    "Risposta 4 kHz – 20 kHz.",
+    "Bobina da 26 mm.",
+    "Cupola in alluminio.",
+    "Magnete in neodimio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 2100 Hz.",
+    "Crossover consigliato da Ciare: 4 kHz."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 58 mm.",
+    "Foro sul pannello Ø 44 mm.",
+    "Profondità totale 41 mm, flangia e guarnizione 4,5 mm.",
+    "Peso 0,35 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "44 mm",
+  "est": "58 mm",
+  "prof": "36,5 mm",
+  "prof_tot": "totale 41 mm",
+  "nota": "Dati Ciare: foro Ø 44 mm, diametro esterno 58 mm, profondità totale 41 mm con flangia e guarnizione da 4,5 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Woofer e midwoofer",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=K",
+   "voci": [
+    "Il tweeter lavora insieme a un woofer o midwoofer che copre medi e bassi.",
+    "Woofer Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter CTB25 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "Nel montante del parabrezza, nel triangolo dello specchietto o in alto sulla portiera, rivolto verso chi ascolta.",
+    "Dietro il supporto servono 41 mm di profondità (flangia compresa)."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 44 mm sul pannello o su un anello adattatore; diametro esterno 58 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 41 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Nel supporto o con gli anelli di montaggio, orientato verso chi ascolta."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto dal DSP (Ciare consiglia 4 kHz); mai senza filtro."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-ctb25-2-1000.jpg",
+   "alt": "Ciare CTB25 con gli anelli di montaggio",
+   "caption": "Tweeter e anelli di montaggio"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-ctb25-risposta-1000.jpg",
+   "alt": "Curva di risposta in frequenza del Ciare CTB25",
+   "caption": "Risposta in frequenza, grafico Ciare"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-ctb25-impedenza-1000.jpg",
+   "alt": "Curva di impedenza del Ciare CTB25",
+   "caption": "Impedenza, grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-ctb25-tweeter-1-4-ohm-per-car-audio-e-spl",
+ "fonti": [
+  {
+   "label": "pagina Ciare CTB25",
+   "url": "https://www.ciare.com/en/products/tweeter/1/4/CTB25"
+  }
+ ]
+}

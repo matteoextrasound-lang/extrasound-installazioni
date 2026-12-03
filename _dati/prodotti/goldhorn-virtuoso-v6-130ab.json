@@ -69,9 +69,11 @@
   {
    "titolo": "Altoparlanti",
    "icona": "diffusore",
+   "link": "caraudio.html#linea=A",
    "voci": [
     "Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
-    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."
+    "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn.",
+    "Altoparlanti e subwoofer Ciare per auto in questa sezione."
    ]
   }
  ],
@@ -135,6 +137,7 @@
  ],
  "brand": "Goldhorn",
  "tipo": "caraudio",
+ "gruppo": "E",
  "crop": true,
  "tab": "Car<br>audio",
  "lato_titolo": "Cosa si collega",

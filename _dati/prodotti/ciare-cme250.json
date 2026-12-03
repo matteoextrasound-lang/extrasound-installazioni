@@ -1,0 +1,171 @@
+{
+ "id": 25423,
+ "slug": "ciare-cme250",
+ "brand": "Ciare",
+ "model": "CME250",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "KG",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer SPL per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CME250: woofer per auto da 10″, 4 Ω, 220 W nominali · 450 W continui. Foro Ø 238 mm, profondità 114 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer SPL 10″ · 4 Ω",
+  "220 W nominali · 450 W continui",
+  "Foro Ø 238 mm · profondità 114 mm"
+ ],
+ "righe": [
+  "Woofer SPL per auto",
+  "Linea SPL (alta pressione sonora)",
+  "Ø 265 mm · foro 238 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CME250</strong> è un woofer da 10″ a 4 Ω della linea SPL (alta pressione sonora) di Ciare: 220 W nominali · 450 W continui, sensibilità 97 dB.",
+  "Ciare indica una cassa chiusa da 30 dm³; con alta sensibilità per impianti ad alta pressione sonora."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/Ciare-CME250-woofer.jpg",
+  "alt": "Ciare CME250, woofer per auto da 10″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 250 mm (10″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 220 W, continua 450 W.",
+    "Sensibilità 97 dB.",
+    "Risposta 70 Hz – 3 kHz.",
+    "Bobina da 50 mm.",
+    "Cono in fibra di cellulosa trattata.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 48 Hz.",
+    "Qts 0,48.",
+    "Vas 74 dm³.",
+    "Xmax 4,5 mm.",
+    "Sd 380 cm².",
+    "Carico consigliato da Ciare: cassa chiusa da 30 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 265 mm.",
+    "Foro sul pannello Ø 238 mm.",
+    "Profondità totale 114 mm, flangia e guarnizione 9 mm.",
+    "Peso 2,7 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "238 mm",
+  "est": "265 mm",
+  "prof": "105 mm",
+  "prof_tot": "totale 114 mm",
+  "nota": "Dati Ciare: foro Ø 238 mm, diametro esterno 265 mm, profondità totale 114 mm con flangia e guarnizione da 9 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CME250 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa chiusa da 30 dm³.",
+    "Foro Ø 238 mm; dietro il pannello servono 105 mm (profondità totale 114 mm meno flangia 9 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 238 mm sul pannello o su un anello adattatore; diametro esterno 265 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 114 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/Ciare-CME250-dimensioni.jpg",
+   "alt": "Disegno quotato del Ciare CME250",
+   "caption": "Disegno quotato Ciare (mm)"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cme250-woofer-10-4-ohm-97-db-per-car-audio-spl",
+ "fonti": [
+  {
+   "label": "pagina Ciare CME250",
+   "url": "https://www.ciare.com/en/products/lf-driver/10/4/CME250"
+  }
+ ]
+}

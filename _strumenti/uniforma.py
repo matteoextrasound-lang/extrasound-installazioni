@@ -328,6 +328,8 @@ def uniforma(d, tutti):
     d = ripulisci(d)
     if d["slug"] in MODELLI:
         return d
+    if d.get("componente"):  # altoparlanti car audio: schede già complete (marchi_ciare_car.py)
+        return d
     d["_tutti"] = tutti
     d = diffusore(d, tutti) if d["tipo"] == "diffusore" else amplificatore(d, tutti)
     d.pop("_tutti", None)

@@ -1,0 +1,169 @@
+{
+ "id": 54848,
+ "slug": "ciare-cw100z",
+ "brand": "Ciare",
+ "model": "CW100Z",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "K",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CW100Z: woofer per auto da 4″, 4 Ω, 40 W nominali · 100 W continui. Foro Ø 91 mm, profondità 49 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer 4″ · 4 Ω",
+  "40 W nominali · 100 W continui",
+  "Foro Ø 91 mm · profondità 49 mm"
+ ],
+ "righe": [
+  "Woofer per auto",
+  "Linea Car",
+  "Ø 100,5 mm · foro 91 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CW100Z</strong> è un woofer da 4″ a 4 Ω della linea Car di Ciare: 40 W nominali · 100 W continui, sensibilità 87 dB.",
+  "Ciare indica una cassa chiusa da 10 dm³."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cw100z-1000.jpg",
+  "alt": "Ciare CW100Z, woofer per auto da 4″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 100 mm (4″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 40 W, continua 100 W.",
+    "Sensibilità 87 dB.",
+    "Bobina da 25 mm.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 107 Hz.",
+    "Qts 0,78.",
+    "Vas 1,9 dm³.",
+    "Xmax 2,1 mm.",
+    "Sd 50 cm².",
+    "Carico consigliato da Ciare: cassa chiusa da 10 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 100,5 mm.",
+    "Foro sul pannello Ø 91 mm.",
+    "Profondità totale 49 mm, flangia e guarnizione 7 mm.",
+    "Peso 0,44 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "91 mm",
+  "est": "100,5 mm",
+  "prof": "42 mm",
+  "prof_tot": "totale 49 mm",
+  "nota": "Dati Ciare: foro Ø 91 mm, diametro esterno 100,5 mm, profondità totale 49 mm con flangia e guarnizione da 7 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CW100Z · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa chiusa da 10 dm³.",
+    "Foro Ø 91 mm; dietro il pannello servono 42 mm (profondità totale 49 mm meno flangia 7 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 91 mm sul pannello o su un anello adattatore; diametro esterno 100,5 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 49 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cw100z-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CW100Z",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cw100z-woofer-4-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CW100Z",
+   "url": "https://www.ciare.com/en/products/lf-driver/4/4/CW100Z"
+  }
+ ]
+}

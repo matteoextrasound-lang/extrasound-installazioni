@@ -25,7 +25,10 @@ SOTTO = {  # sottocategorie: codice -> etichetta
     "L": "LCR per home cinema", "2": "Stereo 2+2 vie", "W": "Subwoofer da incasso", "A": "Amplificati", "E": "Da esterno", "H": "Home cinema, AV e finali", "N": "Streamer di rete",
     "R": "Lettori Hi-Res", "Q": "Lettori con DSP", "U": "Lettori con DSP amplificato", "D": "DSP amplificati",
     "X": "Processori DSP", "V": "Amplificatori",
+    "K": "Woofer e midwoofer", "T": "Tweeter", "C": "Coassiali", "Y": "Subwoofer", "G": "Linea SPL",
 }
+# car audio: gruppi al posto del tipo di collegamento (attributo data-linea delle schede)
+GRUPPI_CA = {"E": "Elettroniche", "A": "Altoparlanti", "B": "Subwoofer"}
 
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -52,10 +55,14 @@ VECCHIE = {'href="amplificatori.html"': 'href="elettroniche.html#cat=M"', 'href=
 
 
 def linea(p):
-    return "" if p["tipo"] in ("sorgente", "caraudio") else LINEA.get(p["slug"], "Z")
+    if p["tipo"] == "caraudio":
+        return p.get("gruppo", "E")
+    return "" if p["tipo"] == "sorgente" else LINEA.get(p["slug"], "Z")
 
 
 def etichette(p):
+    if p["tipo"] == "caraudio":
+        return GRUPPI_CA
     return LINEA_LABEL_AMP if p["tipo"] == "amplificatore" else LINEA_LABEL
 
 
@@ -220,7 +227,7 @@ def lista(prodotti, filtri, conlinea=True):
     lchips = ""
     if conlinea:
         amp = prodotti[0]["tipo"] == "amplificatore"
-        lc = [f'<button class="chip is-on" data-f="linea" data-v="*">{"Tutte le uscite" if amp else "Tutti i collegamenti"}</button>']
+        lc = [f'<button class="chip is-on" data-f="linea" data-v="*">{"Tutte le uscite" if amp else "Tutto il car audio" if prodotti[0]["tipo"] == "caraudio" else "Tutti i collegamenti"}</button>']
         for k, lab in etichette(prodotti[0]).items():
             n = sum(1 for p in prodotti if k in linea(p))
             lc.append(f'<button class="chip chip-linea" data-f="linea" data-v="{k}">{lab} <small>{n}</small></button>')
@@ -274,14 +281,14 @@ def main():
     for nome, sel_f, filtri in (("elettroniche.html", lambda p: p["tipo"] == "amplificatore", ["M", "H"]),
                                 ("diffusori.html", lambda p: p["tipo"] == "diffusore", ["P", "S", "L", "2", "W", "A", "E"]),
                                 ("sorgenti.html", lambda p: p["tipo"] == "sorgente", []),
-                                ("caraudio.html", lambda p: p["tipo"] == "caraudio", ["R", "Q", "U", "D", "X", "V"])):
+                                ("caraudio.html", lambda p: p["tipo"] == "caraudio", ["D", "U", "X", "Q", "V", "R", "K", "T", "C", "Y", "G"])):
         f = ROOT / nome
         if not f.exists():
             continue
         s = f.read_text(encoding="utf-8")
         sel = [p for p in prodotti if sel_f(p)]
         sel.sort(key=lambda p: (p["brand"], p["model"]))
-        s = re.sub(r"<!-- LISTA -->.*?<!-- /LISTA -->", lambda _: "<!-- LISTA -->\n" + lista(sel, filtri, nome not in ("sorgenti.html", "caraudio.html")) + "\n<!-- /LISTA -->", s, flags=re.S)
+        s = re.sub(r"<!-- LISTA -->.*?<!-- /LISTA -->", lambda _: "<!-- LISTA -->\n" + lista(sel, filtri, nome != "sorgenti.html") + "\n<!-- /LISTA -->", s, flags=re.S)
         f.write_text(s, encoding="utf-8")
     # catalogo letto dal modulo preventivi di extrasound.it (snippet 45): solo questi prodotti sono accettati
     cat = {p["slug"]: f'{p["brand"]} {p["model"]}' for p in sorted(prodotti, key=lambda x: x["slug"])}

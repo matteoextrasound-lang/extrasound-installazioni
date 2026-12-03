@@ -127,3 +127,6 @@ Questa cartella non viene pubblicata (GitHub Pages ignora le cartelle che inizia
 - Categorie: R lettori Hi-Res, Q lettori con DSP, U lettori con DSP amplificato, D DSP amplificati, X processori DSP, V amplificatori.
 - Fonti: goldhornaudio.com (pagine prodotto, manuali P5 DSP Ultra e P3 Plus, PDF software DSPA). goldhornaudio.eu NON si usa: contraddice il produttore.
 - Extrasound chiama "Virtuoso V4.150AB" il modello che Goldhorn chiama V4.145AB (4 × 145 W): sulle schede B2B si usa il nome Goldhorn.
+- Altoparlanti e subwoofer Ciare per auto (03/12/2026): `_strumenti/marchi_ciare_car.py`, dati in `_dati/fonti/ciare_car.txt` copiati da ciare.com.
+  Entrano solo i modelli che Ciare mette nel mercato CAR o nella linea SPL; PTS440 e CT441 sono PRO e restano fuori.
+  Gruppi della pagina car audio (attributo data-linea): E elettroniche, A altoparlanti, B subwoofer. Categorie: K woofer, T tweeter, C coassiali, Y subwoofer, G linea SPL.

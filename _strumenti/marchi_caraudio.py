@@ -23,9 +23,9 @@ DOWNLOAD = F("download Goldhorn (software e manuali)", "https://www.goldhornaudi
 RADIO = {"titolo": "Autoradio originale", "icona": "sorgente",
          "voci": ["Ingressi alto livello: si collegano ai cavi degli altoparlanti originali, senza cambiare la radio.",
                   "In alternativa ingressi RCA o digitali da una sorgente dedicata."]}
-ALTOP = {"titolo": "Altoparlanti", "icona": "diffusore",
+ALTOP = {"titolo": "Altoparlanti", "icona": "diffusore", "link": "caraudio.html#linea=A",
          "voci": ["Uscite amplificate verso tweeter, midrange, woofer e subwoofer: ogni via su un canale separato.",
-                  "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn."]}
+                  "Filtri, ritardi ed equalizzazione per ogni canale dal software Goldhorn.", "Altoparlanti e subwoofer Ciare per auto in questa sezione."]}
 PC = {"titolo": "Taratura", "icona": "app",
       "voci": ["Software Goldhorn DSP per PC Windows (scaricabile dal sito Goldhorn).", "Per una taratura precisa si usa un microfono di misura."]}
 
@@ -56,7 +56,7 @@ def coll(*voci):
 
 
 def base(d, imgs, gui, retro, viste=(), retro_cap="", gui_cap=""):
-    d |= {"brand": "Goldhorn", "tipo": "caraudio", "crop": True, "tab": "Car<br>audio", "lato_titolo": "Cosa si collega",
+    d |= {"brand": "Goldhorn", "tipo": "caraudio", "gruppo": "E", "crop": True, "tab": "Car<br>audio", "lato_titolo": "Cosa si collega",
           "img": {"src": U + imgs[0], "alt": imgs[1]},
           "gui": {"src": U + gui[0], "alt": gui[1], "caption": gui_cap},
           "retro": {"src": U + retro[0], "alt": retro[1], "titolo": "Connessioni", "caption": retro_cap}}

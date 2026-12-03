@@ -1,0 +1,181 @@
+{
+ "id": 55124,
+ "slug": "ciare-cs160",
+ "brand": "Ciare",
+ "model": "CS160",
+ "tipo": "caraudio",
+ "gruppo": "B",
+ "componente": true,
+ "cat": "Y",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Subwoofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CS160: subwoofer per auto da 6,5″, 2 × 4 Ω (doppia bobina), 40 W + 40 W nominali · 120 W continui. Foro Ø 142 mm, profondità 80 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Subwoofer 6,5″ · 2 × 4 Ω",
+  "40 W + 40 W nominali · 120 W continui",
+  "Foro Ø 142 mm · profondità 80 mm"
+ ],
+ "righe": [
+  "Subwoofer per auto",
+  "Linea Car",
+  "Ø 169 mm · foro 142 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CS160</strong> è un subwoofer da 6,5″ a 2 × 4 Ω (doppia bobina) della linea Car di Ciare: 40 W + 40 W nominali · 120 W continui, sensibilità 90 dB.",
+  "Doppia bobina da 4 Ω: in serie dà 8 Ω, in parallelo 2 Ω. Ciare indica una cassa reflex da 25 dm³."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cs160-1000.jpg",
+  "alt": "Ciare CS160, subwoofer per auto da 6,5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 165 mm (6,5″).",
+    "Impedenza 2 × 4 Ω (doppia bobina).",
+    "Potenza nominale 40 W + 40 W, continua 120 W.",
+    "Sensibilità 90 dB.",
+    "Bobina da 32 mm.",
+    "Cono in cellulosa trattata.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 62 Hz.",
+    "Qts 0,5.",
+    "Vas 15 dm³.",
+    "Xmax 4 mm.",
+    "Sd 133 cm².",
+    "Carico consigliato da Ciare: cassa reflex da 25 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 169 mm.",
+    "Foro sul pannello Ø 142 mm.",
+    "Profondità totale 80 mm, flangia e guarnizione 6,5 mm.",
+    "Peso 1,44 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "142 mm",
+  "est": "169 mm",
+  "prof": "73,5 mm",
+  "prof_tot": "totale 80 mm",
+  "nota": "Dati Ciare: foro Ø 142 mm, diametro esterno 169 mm, profondità totale 80 mm con flangia e guarnizione da 6,5 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Collegamento delle bobine",
+   "icona": "cavo",
+   "voci": [
+    "Serie: 8 Ω. Parallelo: 2 Ω, solo con amplificatori che accettano 2 Ω.",
+    "Le due bobine sempre collegate, con la stessa polarità."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto con subwoofer",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Anteriori e posteriori sui canali del DSP; il subwoofer su un canale dedicato con filtro passa-basso.",
+    "Bobine in serie (8 Ω) o in parallelo (2 Ω) secondo l'amplificatore."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer CS160 · in cassa",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In una cassa: Ciare indica una cassa reflex da 25 dm³.",
+    "Nel bagagliaio o sotto un sedile, in base al volume disponibile."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 142 mm sul pannello o su un anello adattatore; diametro esterno 169 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 80 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto. Le due bobine con la stessa polarità."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-basso dal DSP e livello rispetto agli altoparlanti; fase o ritardo per allinearlo agli anteriori."
+    ]
+   ],
+   "tabella": [
+    [
+     "Bobine",
+     "Impedenza"
+    ],
+    [
+     "In serie",
+     "8 Ω"
+    ],
+    [
+     "In parallelo",
+     "2 Ω"
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cs160-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CS160",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cs160-subwoofer-6-5-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CS160",
+   "url": "https://www.ciare.com/en/products/lf-driver/6.5/4/CS160"
+  }
+ ]
+}

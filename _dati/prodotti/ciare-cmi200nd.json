@@ -1,0 +1,177 @@
+{
+ "id": 54857,
+ "slug": "ciare-cmi200nd",
+ "brand": "Ciare",
+ "model": "CMI200ND",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "KG",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer SPL per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CMI200ND: woofer per auto da 8″, 4 Ω, 220 W nominali · 450 W continui. Foro Ø 185 mm, profondità 121 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer SPL 8″ · 4 Ω",
+  "220 W nominali · 450 W continui",
+  "Foro Ø 185 mm · profondità 121 mm"
+ ],
+ "righe": [
+  "Woofer SPL per auto",
+  "Linea SPL (alta pressione sonora)",
+  "Ø 208 mm · foro 185 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CMI200ND</strong> è un woofer da 8″ a 4 Ω della linea SPL (alta pressione sonora) di Ciare: 220 W nominali · 450 W continui, sensibilità 98,5 dB.",
+  "Ciare indica una cassa reflex da 8 dm³, accordo 85 Hz; con alta sensibilità per impianti ad alta pressione sonora."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cmi200nd-1000.jpg",
+  "alt": "Ciare CMI200ND, woofer per auto da 8″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 200 mm (8″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 220 W, continua 450 W.",
+    "Sensibilità 98,5 dB.",
+    "Risposta 90 Hz – 5 kHz.",
+    "Bobina da 50 mm.",
+    "Cono in fibra di cellulosa trattata.",
+    "Cestello in alluminio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 80 Hz.",
+    "Qts 0,37.",
+    "Vas 12,5 dm³.",
+    "Xmax 4,5 mm.",
+    "Sd 214 cm².",
+    "Carico consigliato da Ciare: cassa reflex da 8 dm³, accordo 85 Hz."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 208 mm.",
+    "Foro sul pannello Ø 185 mm.",
+    "Profondità totale 121 mm, flangia e guarnizione 11 mm.",
+    "Peso 2 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "185 mm",
+  "est": "208 mm",
+  "prof": "110 mm",
+  "prof_tot": "totale 121 mm",
+  "nota": "Dati Ciare: foro Ø 185 mm, diametro esterno 208 mm, profondità totale 121 mm con flangia e guarnizione da 11 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CMI200ND · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa reflex da 8 dm³, accordo 85 Hz.",
+    "Foro Ø 185 mm; dietro il pannello servono 110 mm (profondità totale 121 mm meno flangia 11 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 185 mm sul pannello o su un anello adattatore; diametro esterno 208 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 121 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cmi200nd-risposta-1000.jpg",
+   "alt": "Curva di risposta in frequenza del Ciare CMI200ND",
+   "caption": "Risposta in frequenza, grafico Ciare"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cmi200nd-impedenza-1000.jpg",
+   "alt": "Curva di impedenza del Ciare CMI200ND",
+   "caption": "Impedenza, grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cmi200nd-woofer-8-4-ohm-per-car-audio-spl",
+ "fonti": [
+  {
+   "label": "pagina Ciare CMI200ND",
+   "url": "https://www.ciare.com/en/products/lf-driver/8/4/CMI200ND"
+  }
+ ]
+}

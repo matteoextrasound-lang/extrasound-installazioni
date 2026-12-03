@@ -1,0 +1,169 @@
+{
+ "id": 54753,
+ "slug": "ciare-cw130z",
+ "brand": "Ciare",
+ "model": "CW130Z",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "K",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CW130Z: woofer per auto da 5″, 4 Ω, 50 W nominali · 100 W continui. Foro Ø 112 mm, profondità 55 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer 5″ · 4 Ω",
+  "50 W nominali · 100 W continui",
+  "Foro Ø 112 mm · profondità 55 mm"
+ ],
+ "righe": [
+  "Woofer per auto",
+  "Linea Car",
+  "Ø 129,5 mm · foro 112 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CW130Z</strong> è un woofer da 5″ a 4 Ω della linea Car di Ciare: 50 W nominali · 100 W continui, sensibilità 88 dB.",
+  "Ciare indica il montaggio nel pannello della portiera."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cw130z-1000.jpg",
+  "alt": "Ciare CW130Z, woofer per auto da 5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 130 mm (5″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 50 W, continua 100 W.",
+    "Sensibilità 88 dB.",
+    "Bobina da 25 mm.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 75 Hz.",
+    "Qts 0,81.",
+    "Vas 6,5 dm³.",
+    "Xmax 2,1 mm.",
+    "Sd 82 cm².",
+    "Carico consigliato da Ciare: pannello della portiera."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 129,5 mm.",
+    "Foro sul pannello Ø 112 mm.",
+    "Profondità totale 55 mm, flangia e guarnizione 8 mm.",
+    "Peso 0,49 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "112 mm",
+  "est": "129,5 mm",
+  "prof": "47 mm",
+  "prof_tot": "totale 55 mm",
+  "nota": "Dati Ciare: foro Ø 112 mm, diametro esterno 129,5 mm, profondità totale 55 mm con flangia e guarnizione da 8 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CW130Z · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "Nella portiera, al posto dell'altoparlante originale.",
+    "Foro Ø 112 mm; dietro il pannello servono 47 mm (profondità totale 55 mm meno flangia 8 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 112 mm sul pannello o su un anello adattatore; diametro esterno 129,5 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 55 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cw130z-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CW130Z",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cw130z-woofer-5-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CW130Z",
+   "url": "https://www.ciare.com/en/products/lf-driver/5/4/CW130Z"
+  }
+ ]
+}

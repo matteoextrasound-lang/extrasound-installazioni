@@ -1,0 +1,170 @@
+{
+ "id": 54960,
+ "slug": "ciare-cxe104",
+ "brand": "Ciare",
+ "model": "CXE104",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "C",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Coassiale per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CXE104: altoparlante coassiale per auto da 4″, 4 Ω, 50 W nominali · 100 W continui. Foro Ø 91 mm, profondità 47 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Coassiale 4″ · 4 Ω",
+  "50 W nominali · 100 W continui",
+  "Foro Ø 91 mm · profondità 47 mm"
+ ],
+ "righe": [
+  "Coassiale per auto",
+  "Linea Car",
+  "Ø 100,5 mm · foro 91 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CXE104</strong> è un altoparlante coassiale da 4″ a 4 Ω della linea Car di Ciare: 50 W nominali · 100 W continui, sensibilità 91 dB.",
+  "Woofer e tweeter nello stesso altoparlante: sostituisce gli altoparlanti originali con un solo foro, senza tweeter separato."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cxe104-1000.jpg",
+  "alt": "Ciare CXE104, altoparlante coassiale per auto da 4″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 100 mm (4″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 50 W, continua 100 W.",
+    "Sensibilità 91 dB.",
+    "Bobina da 25 mm.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 119 Hz.",
+    "Qts 0,93.",
+    "Vas 2,38 dm³.",
+    "Xmax 2,1 mm.",
+    "Sd 50 cm²."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 100,5 mm.",
+    "Foro sul pannello Ø 91 mm.",
+    "Profondità totale 47 mm, flangia e guarnizione 7 mm.",
+    "Peso 0,46 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "91 mm",
+  "est": "100,5 mm",
+  "prof": "40 mm",
+  "prof_tot": "totale 47 mm",
+  "nota": "Dati Ciare: foro Ø 91 mm, diametro esterno 100,5 mm, profondità totale 47 mm con flangia e guarnizione da 7 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 206",
+   "link": "scheda-goldhorn-dspa-206.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSP206.jpg",
+   "alt": "Goldhorn DSPA 206 nero visto dai due lati",
+   "voci": [
+    "Si collega alla radio originale: 4 canali per anteriori e posteriori.",
+    "Uscite RCA per un subwoofer."
+   ]
+  },
+  {
+   "titolo": "Subwoofer",
+   "icona": "subwoofer",
+   "link": "caraudio.html#linea=B",
+   "voci": [
+    "Per i bassi più profondi: canale del DSP o amplificatore dedicato."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Coassiali sulla radio originale",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Il DSP prende il segnale dalla radio e pilota i quattro coassiali, un canale ciascuno.",
+    "Subwoofer facoltativo sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori · 2 × CXE104"
+    },
+    {
+     "label": "Posteriori · 2 × CXE104"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "Nella portiera, al posto dell'altoparlante originale.",
+    "Foro Ø 91 mm; dietro il pannello servono 40 mm (profondità totale 47 mm meno flangia 7 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 91 mm sul pannello o su un anello adattatore; diametro esterno 100,5 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 47 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Passa-alto dal DSP per alleggerire i bassi se c'è un subwoofer; livelli bilanciati tra anteriori e posteriori."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cxe104-risposta-1000.jpg",
+   "alt": "Curva di risposta in frequenza del Ciare CXE104",
+   "caption": "Risposta in frequenza, grafico Ciare"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cxe104-impedenza-1000.jpg",
+   "alt": "Curva di impedenza del Ciare CXE104",
+   "caption": "Impedenza, grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cxe104-altoparlante-coassiale-4-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CXE104",
+   "url": "https://www.ciare.com/en/products/coaxial/4/4/CXE104"
+  }
+ ]
+}

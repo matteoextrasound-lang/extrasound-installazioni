@@ -1,0 +1,176 @@
+{
+ "id": 55142,
+ "slug": "ciare-cw162",
+ "brand": "Ciare",
+ "model": "CW162",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "K",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CW162: woofer per auto da 6,5″, 4 Ω, 90 W nominali · 200 W continui. Foro Ø 142 mm, profondità 80,5 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer 6,5″ · 4 Ω",
+  "90 W nominali · 200 W continui",
+  "Foro Ø 142 mm · profondità 80,5 mm"
+ ],
+ "righe": [
+  "Woofer per auto",
+  "Linee Car e Home",
+  "Ø 165,5 mm · foro 142 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CW162</strong> è un woofer da 6,5″ a 4 Ω delle linee Car e Home di Ciare: 90 W nominali · 200 W continui, sensibilità 91 dB.",
+  "Ciare indica una cassa reflex da 6 dm³."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cw162-1000.jpg",
+  "alt": "Ciare CW162, woofer per auto da 6,5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 165 mm (6,5″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 90 W, continua 200 W.",
+    "Sensibilità 91 dB.",
+    "Bobina da 38 mm.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 40 Hz.",
+    "Qts 0,21.",
+    "Vas 26 dm³.",
+    "Xmax 7 mm.",
+    "Sd 133 cm².",
+    "Carico consigliato da Ciare: cassa reflex da 6 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 165,5 mm.",
+    "Foro sul pannello Ø 142 mm.",
+    "Profondità totale 80,5 mm, flangia e guarnizione 7,5 mm.",
+    "Peso 2,4 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "142 mm",
+  "est": "165,5 mm",
+  "prof": "73 mm",
+  "prof_tot": "totale 80,5 mm",
+  "nota": "Dati Ciare: foro Ø 142 mm, diametro esterno 165,5 mm, profondità totale 80,5 mm con flangia e guarnizione da 7,5 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  },
+  {
+   "titolo": "Anche per casa",
+   "icona": "diffusore",
+   "voci": [
+    "Ciare lo inserisce anche nella linea Home, per diffusori da casa."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CW162 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa reflex da 6 dm³.",
+    "Foro Ø 142 mm; dietro il pannello servono 73 mm (profondità totale 80,5 mm meno flangia 7,5 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 142 mm sul pannello o su un anello adattatore; diametro esterno 165,5 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 80,5 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cw162-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CW162",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cw162-woofer-6-5-4-ohm-per-car-audio-e-hi-fi",
+ "fonti": [
+  {
+   "label": "pagina Ciare CW162",
+   "url": "https://www.ciare.com/en/products/lf-driver/6.5/4/CW162"
+  }
+ ]
+}

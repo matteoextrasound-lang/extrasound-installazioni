@@ -1,0 +1,166 @@
+{
+ "id": 54772,
+ "slug": "ciare-ct382",
+ "brand": "Ciare",
+ "model": "CT382",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "TG",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Tweeter SPL per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CT382: tweeter per auto da 1,5″, 6 Ω, 200 W nominali · 400 W continui. Foro Ø 105 mm, profondità 63 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Tweeter SPL 1,5″ · 6 Ω",
+  "200 W nominali · 400 W continui",
+  "Foro Ø 105 mm · profondità 63 mm"
+ ],
+ "righe": [
+  "Tweeter SPL per auto",
+  "Linea SPL (alta pressione sonora)",
+  "Ø 150 mm · foro 105 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CT382</strong> è un tweeter da 1,5″ a 6 Ω della linea SPL (alta pressione sonora) di Ciare: 200 W nominali · 400 W continui, sensibilità 105 dB.",
+  "Riproduce gli alti (4 kHz – 20 kHz): si usa con un woofer o un midwoofer, con il filtro passa-alto del DSP o un crossover passivo."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-ct382-1000.jpg",
+  "alt": "Ciare CT382, tweeter per auto da 1,5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 38 mm (1,5″).",
+    "Impedenza 6 Ω.",
+    "Potenza nominale 200 W, continua 400 W.",
+    "Sensibilità 105 dB.",
+    "Risposta 4 kHz – 20 kHz.",
+    "Bobina da 38 mm.",
+    "Cupola in alluminio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 2000 Hz."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 150 mm.",
+    "Foro sul pannello Ø 105 mm.",
+    "Profondità totale 63 mm, flangia e guarnizione 3 mm.",
+    "Peso 2 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "105 mm",
+  "est": "150 mm",
+  "prof": "60 mm",
+  "prof_tot": "totale 63 mm",
+  "nota": "Dati Ciare: foro Ø 105 mm, diametro esterno 150 mm, profondità totale 63 mm con flangia e guarnizione da 3 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Woofer e midwoofer",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=K",
+   "voci": [
+    "Il tweeter lavora insieme a un woofer o midwoofer che copre medi e bassi.",
+    "Woofer Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter CT382 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "Nel montante del parabrezza, nel triangolo dello specchietto o in alto sulla portiera, rivolto verso chi ascolta.",
+    "Dietro il supporto servono 63 mm di profondità (flangia compresa)."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 105 mm sul pannello o su un anello adattatore; diametro esterno 150 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 63 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Nel supporto o con gli anelli di montaggio, orientato verso chi ascolta."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto dal DSP sopra l’inizio della risposta, 4 kHz; mai senza filtro."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-ct382-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CT382",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-ct382-tweeter-1-5-6-ohm-per-car-audio-spl",
+ "fonti": [
+  {
+   "label": "pagina Ciare CT382",
+   "url": "https://www.ciare.com/en/products/tweeter/1.5/6/CT382"
+  }
+ ]
+}

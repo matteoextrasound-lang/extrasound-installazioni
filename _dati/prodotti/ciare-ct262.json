@@ -1,0 +1,167 @@
+{
+ "id": 54890,
+ "slug": "ciare-ct262",
+ "brand": "Ciare",
+ "model": "CT262",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "T",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Tweeter per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CT262: tweeter per auto da 1″, 4 Ω, 100 W nominali · 200 W continui. Foro Ø 77 mm, profondità 30 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Tweeter 1″ · 4 Ω",
+  "100 W nominali · 200 W continui",
+  "Foro Ø 77 mm · profondità 30 mm"
+ ],
+ "righe": [
+  "Tweeter per auto",
+  "Linea Car",
+  "Ø 100 mm · foro 77 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CT262</strong> è un tweeter da 1″ a 4 Ω della linea Car di Ciare: 100 W nominali · 200 W continui, sensibilità 90 dB.",
+  "Riproduce gli alti (2 kHz – 20 kHz): si usa con un woofer o un midwoofer, con il filtro passa-alto del DSP o un crossover passivo."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-ct262-1000.jpg",
+  "alt": "Ciare CT262, tweeter per auto da 1″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 26 mm (1″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 100 W, continua 200 W.",
+    "Sensibilità 90 dB.",
+    "Risposta 2 kHz – 20 kHz.",
+    "Bobina da 26 mm.",
+    "Cupola morbida in seta."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 1000 Hz.",
+    "Qts 0,86.",
+    "Sd 8 cm²."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 100 mm.",
+    "Foro sul pannello Ø 77 mm.",
+    "Profondità totale 30 mm, flangia e guarnizione 4 mm.",
+    "Peso 0,63 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "77 mm",
+  "est": "100 mm",
+  "prof": "26 mm",
+  "prof_tot": "totale 30 mm",
+  "nota": "Dati Ciare: foro Ø 77 mm, diametro esterno 100 mm, profondità totale 30 mm con flangia e guarnizione da 4 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Woofer e midwoofer",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=K",
+   "voci": [
+    "Il tweeter lavora insieme a un woofer o midwoofer che copre medi e bassi.",
+    "Woofer Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter CT262 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "Nel montante del parabrezza, nel triangolo dello specchietto o in alto sulla portiera, rivolto verso chi ascolta.",
+    "Dietro il supporto servono 30 mm di profondità (flangia compresa)."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 77 mm sul pannello o su un anello adattatore; diametro esterno 100 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 30 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Nel supporto o con gli anelli di montaggio, orientato verso chi ascolta."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto dal DSP sopra l’inizio della risposta, 2 kHz; mai senza filtro."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-ct262-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CT262",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-ct262-tweeter-1-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CT262",
+   "url": "https://www.ciare.com/en/products/tweeter/1/4/CT262"
+  }
+ ]
+}

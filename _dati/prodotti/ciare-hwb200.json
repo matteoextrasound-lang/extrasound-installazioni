@@ -1,0 +1,183 @@
+{
+ "id": 55093,
+ "slug": "ciare-hwb200",
+ "brand": "Ciare",
+ "model": "HWB200",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "K",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare HWB200: woofer per auto da 8″, 8 Ω, 130 W nominali · 260 W continui. Foro Ø 184 mm, profondità 94,5 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer 8″ · 8 Ω",
+  "130 W nominali · 260 W continui",
+  "Foro Ø 184 mm · profondità 94,5 mm"
+ ],
+ "righe": [
+  "Woofer per auto",
+  "Linee Car e Home",
+  "Ø 224 mm · foro 184 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare HWB200</strong> è un woofer da 8″ a 8 Ω delle linee Car e Home di Ciare: 130 W nominali · 260 W continui, sensibilità 90 dB.",
+  "Ciare indica una cassa reflex da 45 dm³."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-hwb200-1000.jpg",
+  "alt": "Ciare HWB200, woofer per auto da 8″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 200 mm (8″).",
+    "Impedenza 8 Ω.",
+    "Potenza nominale 130 W, continua 260 W.",
+    "Sensibilità 90 dB.",
+    "Risposta 30 Hz – 5 kHz.",
+    "Bobina da 38 mm.",
+    "Cono in fibra di cellulosa trattata.",
+    "Cestello in alluminio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 32 Hz.",
+    "Qts 0,39.",
+    "Vas 59 dm³.",
+    "Xmax 7 mm.",
+    "Sd 223 cm².",
+    "Carico consigliato da Ciare: cassa reflex da 45 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 224 mm.",
+    "Foro sul pannello Ø 184 mm.",
+    "Profondità totale 94,5 mm, flangia e guarnizione 7,5 mm.",
+    "Peso 2,75 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "184 mm",
+  "est": "224 mm",
+  "prof": "87 mm",
+  "prof_tot": "totale 94,5 mm",
+  "nota": "Dati Ciare: foro Ø 184 mm, diametro esterno 224 mm, profondità totale 94,5 mm con flangia e guarnizione da 7,5 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  },
+  {
+   "titolo": "Anche per casa",
+   "icona": "diffusore",
+   "voci": [
+    "Ciare lo inserisce anche nella linea Home, per diffusori da casa."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer HWB200 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa reflex da 45 dm³.",
+    "Foro Ø 184 mm; dietro il pannello servono 87 mm (profondità totale 94,5 mm meno flangia 7,5 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 184 mm sul pannello o su un anello adattatore; diametro esterno 224 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 94,5 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-hwb200-risposta-1000.jpg",
+   "alt": "Curva di risposta in frequenza del Ciare HWB200",
+   "caption": "Risposta in frequenza, grafico Ciare"
+  },
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-hwb200-impedenza-1000.jpg",
+   "alt": "Curva di impedenza del Ciare HWB200",
+   "caption": "Impedenza, grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-hwb200-woofer-8-8-ohm-per-car-audio-e-hi-fi",
+ "fonti": [
+  {
+   "label": "pagina Ciare HWB200",
+   "url": "https://www.ciare.com/en/products/lf-driver/8/8/HWB200"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": 54748,
+ "slug": "ciare-cs130",
+ "brand": "Ciare",
+ "model": "CS130",
+ "tipo": "caraudio",
+ "gruppo": "B",
+ "componente": true,
+ "cat": "Y",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Subwoofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CS130: subwoofer per auto da 5″, 2 × 4 Ω (doppia bobina), 30 W + 30 W nominali · 90 W continui. Foro Ø 112 mm, profondità 69,5 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Subwoofer 5″ · 2 × 4 Ω",
+  "30 W + 30 W nominali · 90 W continui",
+  "Foro Ø 112 mm · profondità 69,5 mm"
+ ],
+ "righe": [
+  "Subwoofer per auto",
+  "Linea Car",
+  "Ø 129,5 mm · foro 112 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CS130</strong> è un subwoofer da 5″ a 2 × 4 Ω (doppia bobina) della linea Car di Ciare: 30 W + 30 W nominali · 90 W continui, sensibilità 88 dB.",
+  "Doppia bobina da 4 Ω: in serie dà 8 Ω, in parallelo 2 Ω. Ciare indica una cassa reflex da 6 dm³, accordo 63 Hz."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cs130-1000.jpg",
+  "alt": "Ciare CS130, subwoofer per auto da 5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 130 mm (5″).",
+    "Impedenza 2 × 4 Ω (doppia bobina).",
+    "Potenza nominale 30 W + 30 W, continua 90 W.",
+    "Sensibilità 88 dB.",
+    "Risposta 50 Hz – 1,5 kHz.",
+    "Bobina da 32 mm.",
+    "Cono in cellulosa trattata.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 70 Hz.",
+    "Qts 0,46.",
+    "Vas 4,7 dm³.",
+    "Xmax 5 mm.",
+    "Sd 75 cm².",
+    "Carico consigliato da Ciare: cassa reflex da 6 dm³, accordo 63 Hz."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 129,5 mm.",
+    "Foro sul pannello Ø 112 mm.",
+    "Profondità totale 69,5 mm, flangia e guarnizione 7 mm.",
+    "Peso 1,35 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "112 mm",
+  "est": "129,5 mm",
+  "prof": "62,5 mm",
+  "prof_tot": "totale 69,5 mm",
+  "nota": "Dati Ciare: foro Ø 112 mm, diametro esterno 129,5 mm, profondità totale 69,5 mm con flangia e guarnizione da 7 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 1216 Plus",
+   "link": "scheda-goldhorn-dspa-1216-plus.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-1216-Plus.jpg",
+   "alt": "Due Goldhorn DSPA 1216 Plus neri visti dai due lati",
+   "voci": [
+    "Canali da 80 W e da 150 W / 4 Ω max, anche a ponte.",
+    "Filtri e ritardi per ogni canale."
+   ]
+  },
+  {
+   "titolo": "Collegamento delle bobine",
+   "icona": "cavo",
+   "voci": [
+    "Serie: 8 Ω. Parallelo: 2 Ω, solo con amplificatori che accettano 2 Ω.",
+    "Le due bobine sempre collegate, con la stessa polarità."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Impianto con subwoofer",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Anteriori e posteriori sui canali del DSP; il subwoofer su un canale dedicato con filtro passa-basso.",
+    "Bobine in serie (8 Ω) o in parallelo (2 Ω) secondo l'amplificatore."
+   ],
+   "zone": [
+    {
+     "label": "Anteriori"
+    },
+    {
+     "label": "Posteriori"
+    },
+    {
+     "label": "Subwoofer CS130 · in cassa",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In una cassa: Ciare indica una cassa reflex da 6 dm³, accordo 63 Hz.",
+    "Nel bagagliaio o sotto un sedile, in base al volume disponibile."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 112 mm sul pannello o su un anello adattatore; diametro esterno 129,5 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 69,5 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto. Le due bobine con la stessa polarità."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-basso dal DSP e livello rispetto agli altoparlanti; fase o ritardo per allinearlo agli anteriori."
+    ]
+   ],
+   "tabella": [
+    [
+     "Bobine",
+     "Impedenza"
+    ],
+    [
+     "In serie",
+     "8 Ω"
+    ],
+    [
+     "In parallelo",
+     "2 Ω"
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cs130-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CS130",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cs130-subwoofer-5-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CS130",
+   "url": "https://www.ciare.com/en/products/lf-driver/5/4/CS130"
+  }
+ ]
+}

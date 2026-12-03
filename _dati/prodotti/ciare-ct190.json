@@ -1,0 +1,167 @@
+{
+ "id": 54798,
+ "slug": "ciare-ct190",
+ "brand": "Ciare",
+ "model": "CT190",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "T",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Tweeter per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CT190: tweeter per auto da 0,75″, 4 Ω, 50 W nominali · 100 W continui. Foro Ø 32 mm, profondità 17,5 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Tweeter 0,75″ · 4 Ω",
+  "50 W nominali · 100 W continui",
+  "Foro Ø 32 mm · profondità 17,5 mm"
+ ],
+ "righe": [
+  "Tweeter per auto",
+  "Linea Car",
+  "Ø 35 mm · foro 32 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CT190</strong> è un tweeter da 0,75″ a 4 Ω della linea Car di Ciare: 50 W nominali · 100 W continui, sensibilità 89 dB.",
+  "Riproduce gli alti (5 kHz – 20 kHz): si usa con un woofer o un midwoofer, con il filtro passa-alto del DSP o un crossover passivo."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-ct190-1000.jpg",
+  "alt": "Ciare CT190, tweeter per auto da 0,75″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 20 mm (0,75″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 50 W, continua 100 W.",
+    "Sensibilità 89 dB.",
+    "Risposta 5 kHz – 20 kHz.",
+    "Bobina da 20 mm.",
+    "Cupola in seta."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 1500 Hz.",
+    "Qts 3,2.",
+    "Sd 4 cm²."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 35 mm.",
+    "Foro sul pannello Ø 32 mm.",
+    "Profondità totale 17,5 mm, flangia e guarnizione 6 mm.",
+    "Peso 0,05 kg."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "32 mm",
+  "est": "35 mm",
+  "prof": "11,5 mm",
+  "prof_tot": "totale 17,5 mm",
+  "nota": "Dati Ciare: foro Ø 32 mm, diametro esterno 35 mm, profondità totale 17,5 mm con flangia e guarnizione da 6 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Woofer e midwoofer",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=K",
+   "voci": [
+    "Il tweeter lavora insieme a un woofer o midwoofer che copre medi e bassi.",
+    "Woofer Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter CT190 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "Nel montante del parabrezza, nel triangolo dello specchietto o in alto sulla portiera, rivolto verso chi ascolta.",
+    "Dietro il supporto servono 17,5 mm di profondità (flangia compresa)."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 32 mm sul pannello o su un anello adattatore; diametro esterno 35 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 17,5 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Nel supporto o con gli anelli di montaggio, orientato verso chi ascolta."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto dal DSP sopra l’inizio della risposta, 5 kHz; mai senza filtro."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-ct190-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CT190",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-ct190-tweeter-0-75-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CT190",
+   "url": "https://www.ciare.com/en/products/tweeter/0.75/4/CT190"
+  }
+ ]
+}

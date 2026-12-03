@@ -1,0 +1,172 @@
+{
+ "id": 54823,
+ "slug": "ciare-cm100",
+ "brand": "Ciare",
+ "model": "CM100",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "K",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CM100: woofer per auto da 4″, 4 Ω, 60 W nominali · 150 W continui. Foro Ø 91 mm, profondità 55 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer 4″ · 4 Ω",
+  "60 W nominali · 150 W continui",
+  "Foro Ø 91 mm · profondità 55 mm"
+ ],
+ "righe": [
+  "Woofer per auto",
+  "Linea Car",
+  "Ø 100,5 mm · foro 91 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CM100</strong> è un woofer da 4″ a 4 Ω della linea Car di Ciare: 60 W nominali · 150 W continui, sensibilità 89 dB.",
+  "Ciare indica una cassa chiusa da 1 dm³."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cm100-1000.jpg",
+  "alt": "Ciare CM100, woofer per auto da 4″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 100 mm (4″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 60 W, continua 150 W.",
+    "Sensibilità 89 dB.",
+    "Risposta 150 Hz – 8 kHz.",
+    "Bobina da 25 mm.",
+    "Cono in fibra di cellulosa.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 160 Hz.",
+    "Qts 0,43.",
+    "Vas 1,8 dm³.",
+    "Xmax 1,9 mm.",
+    "Sd 48 cm².",
+    "Carico consigliato da Ciare: cassa chiusa da 1 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 100,5 mm.",
+    "Foro sul pannello Ø 91 mm.",
+    "Profondità totale 55 mm, flangia e guarnizione 6 mm.",
+    "Peso 0,65 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "91 mm",
+  "est": "100,5 mm",
+  "prof": "49 mm",
+  "prof_tot": "totale 55 mm",
+  "nota": "Dati Ciare: foro Ø 91 mm, diametro esterno 100,5 mm, profondità totale 55 mm con flangia e guarnizione da 6 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CM100 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa chiusa da 1 dm³.",
+    "Foro Ø 91 mm; dietro il pannello servono 49 mm (profondità totale 55 mm meno flangia 6 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 91 mm sul pannello o su un anello adattatore; diametro esterno 100,5 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 55 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cm100-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CM100",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cm100-woofer-4-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CM100",
+   "url": "https://www.ciare.com/en/products/lf-driver/4/4/CM100"
+  }
+ ]
+}

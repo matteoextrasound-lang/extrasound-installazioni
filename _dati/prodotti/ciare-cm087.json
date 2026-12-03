@@ -1,0 +1,172 @@
+{
+ "id": 54720,
+ "slug": "ciare-cm087",
+ "brand": "Ciare",
+ "model": "CM087",
+ "tipo": "caraudio",
+ "gruppo": "A",
+ "componente": true,
+ "cat": "K",
+ "crop": true,
+ "tab": "Car<br>audio",
+ "tipo_label": "Woofer per auto",
+ "lato_titolo": "Misure di montaggio",
+ "meta": "Ciare CM087: woofer per auto da 3,5″, 4 Ω, 30 W nominali · 90 W continui. Foro Ø 77 mm, profondità 41 mm. Dati Ciare, schemi e montaggio per l'installatore.",
+ "chiave": [
+  "Woofer 3,5″ · 4 Ω",
+  "30 W nominali · 90 W continui",
+  "Foro Ø 77 mm · profondità 41 mm"
+ ],
+ "righe": [
+  "Woofer per auto",
+  "Linea Car",
+  "Ø 87 mm · foro 77 mm"
+ ],
+ "intro": [
+  "Il <strong>Ciare CM087</strong> è un woofer da 3,5″ a 4 Ω della linea Car di Ciare: 30 W nominali · 90 W continui, sensibilità 89 dB.",
+  "Ciare indica una cassa chiusa da 1 dm³."
+ ],
+ "img": {
+  "src": "https://www.extrasound.it/wp-content/uploads/ciare-cm087-1000.jpg",
+  "alt": "Ciare CM087, woofer per auto da 3,5″"
+ },
+ "colonne": [
+  {
+   "titolo": "Caratteristiche",
+   "voci": [
+    "Diametro nominale 87 mm (3,5″).",
+    "Impedenza 4 Ω.",
+    "Potenza nominale 30 W, continua 90 W.",
+    "Sensibilità 89 dB.",
+    "Risposta 150 Hz – 10 kHz.",
+    "Bobina da 20 mm.",
+    "Cono in fibra di cellulosa.",
+    "Cestello in acciaio."
+   ]
+  },
+  {
+   "titolo": "Parametri",
+   "voci": [
+    "Fs 122 Hz.",
+    "Qts 0,64.",
+    "Vas 1,2 dm³.",
+    "Xmax 1,5 mm.",
+    "Sd 35 cm².",
+    "Carico consigliato da Ciare: cassa chiusa da 1 dm³."
+   ]
+  },
+  {
+   "titolo": "Montaggio",
+   "voci": [
+    "Diametro esterno 87 mm.",
+    "Foro sul pannello Ø 77 mm.",
+    "Profondità totale 41 mm, flangia e guarnizione 5 mm.",
+    "Peso 0,33 kg.",
+    "Terminali faston."
+   ]
+  }
+ ],
+ "misure": {
+  "forma": "tondo",
+  "foro": "77 mm",
+  "est": "87 mm",
+  "prof": "36 mm",
+  "prof_tot": "totale 41 mm",
+  "nota": "Dati Ciare: foro Ø 77 mm, diametro esterno 87 mm, profondità totale 41 mm con flangia e guarnizione da 5 mm. Disegno non in scala."
+ },
+ "collega": [
+  {
+   "titolo": "Goldhorn DSPA 406 V2.0",
+   "link": "scheda-goldhorn-dspa-406-v2.html",
+   "img": "https://www.extrasound.it/wp-content/uploads/Goldhorn-DSPA-406.jpg",
+   "alt": "Goldhorn DSPA 406 nero visto dai due lati",
+   "voci": [
+    "Un canale amplificato per ogni altoparlante.",
+    "Filtri, ritardi ed equalizzazione dal software Goldhorn."
+   ]
+  },
+  {
+   "titolo": "Tweeter",
+   "icona": "diffusore",
+   "link": "caraudio.html#cat=T",
+   "voci": [
+    "Con un woofer serve un tweeter per gli alti, su un canale separato del DSP o con un crossover passivo.",
+    "Tweeter Ciare per auto in questa sezione."
+   ]
+  }
+ ],
+ "sistemi": [
+  {
+   "titolo": "Anteriore a due vie con DSP",
+   "apparecchio": "DSP amplificato",
+   "voci": [
+    "Tweeter e woofer su canali separati: il DSP divide le frequenze e allinea i tempi.",
+    "Subwoofer facoltativo su un canale o sull'uscita RCA."
+   ],
+   "zone": [
+    {
+     "label": "Tweeter sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Woofer CM087 · sx e dx",
+     "tipo": "2"
+    },
+    {
+     "label": "Subwoofer · uscita RCA",
+     "tipo": "sub"
+    }
+   ]
+  },
+  {
+   "titolo": "Dove montarlo",
+   "voci": [
+    "In portiera, al posto dell'altoparlante originale, oppure in una cassa: per la cassa Ciare indica una cassa chiusa da 1 dm³.",
+    "Foro Ø 77 mm; dietro il pannello servono 36 mm (profondità totale 41 mm meno flangia 5 mm): controlla il finestrino abbassato."
+   ]
+  },
+  {
+   "titolo": "Montaggio in 6 passi",
+   "passi": [
+    [
+     "Foro",
+     "Foro Ø 77 mm sul pannello o su un anello adattatore; diametro esterno 87 mm."
+    ],
+    [
+     "Profondità",
+     "Profondità totale 41 mm: verifica lo spazio dietro il pannello prima di tagliare."
+    ],
+    [
+     "Cavi",
+     "Cavo dal canale del DSP all'altoparlante; nella portiera passa dal soffietto in gomma tra scocca e porta."
+    ],
+    [
+     "Polarità",
+     "+ sul terminale positivo, − sul negativo, uguale su tutti gli altoparlanti dell'impianto."
+    ],
+    [
+     "Fissaggio",
+     "Viti sul pannello con la guarnizione: il pannello non deve vibrare e non devono esserci fughe d'aria intorno."
+    ],
+    [
+     "Taratura",
+     "Filtro passa-alto per proteggerlo dai bassi più profondi se c'è un subwoofer, passa-basso verso il tweeter."
+    ]
+   ]
+  }
+ ],
+ "viste": [
+  {
+   "src": "https://www.extrasound.it/wp-content/uploads/ciare-cm087-grafico-1000.jpg",
+   "alt": "Curve di risposta e impedenza del Ciare CM087",
+   "caption": "Risposta in frequenza (rosso) e impedenza (blu), grafico Ciare"
+  }
+ ],
+ "extrasound": "https://www.extrasound.it/ciare-cm087-woofer-3-5-4-ohm-per-car-audio",
+ "fonti": [
+  {
+   "label": "pagina Ciare CM087",
+   "url": "https://www.ciare.com/en/products/lf-driver/3.5/4/CM087"
+  }
+ ]
+}
